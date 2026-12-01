@@ -115,5 +115,67 @@
         "summary": "先由连续性确定 f(0)，再判断差商极限；可导不意味着函数值为零。"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "subject": "高等数学 · 定积分与二重积分定义求极限",
+    "entries": [
+      {
+        "question": "第17题（原题转录）：求极限 \\[I=\\lim_{n\\to\\infty}\\frac1{n^2}\\sum_{i=1}^n\\sum_{j=1}^{2n}e^{\\max\\{\\frac in,\\frac j{2n}\\}}\\cos\\left(\\max\\left\\{\\frac in,\\frac j{2n}\\right\\}\\right).\\]",
+        "solution": [
+          "令 \\(x=i/n,\\ y=j/(2n)\\)，则 \\(\\Delta S=1/(2n^2)\\)，区域为单位正方形。",
+          "\\[I=2\\iint_{[0,1]^2}e^{\\max\\{x,y\\}}\\cos(\\max\\{x,y\\})\\,dxdy.\\]",
+          "沿 \\(y=x\\) 分区，利用轮换对称性，只计算 \\(0\\le y\\le x\\le1\\) 的部分。",
+          "\\[I=4\\int_0^1dx\\int_0^x e^x\\cos x\\,dy=4\\int_0^1xe^x\\cos x\\,dx.\\]",
+          "分部积分：\\[I=2[xe^x(\\sin x+\\cos x)-e^x\\sin x]_0^1=\\boxed{2e\\cos1}.\\]"
+        ],
+        "notes": [
+          "原系数是面积微元的2倍；求和上限 \\(2n\\) 不等于积分上限2。",
+          "区域和被积函数都关于 y=x 对称，才可只算一半。"
+        ],
+        "summary": "双重求和 → 确定变量、步长、区域 → 分区与对称 → 分部积分。",
+        "diagram": "square"
+      },
+      {
+        "question": "第1题（原题转录）：\\[\\lim_{n\\to\\infty}\\frac1n\\sum_{i=1}^n\\int_1^{i/n}\\frac{\\sin x}{x}\\,dx=\\ ?\\] A. \\(1-2\\cos1\\)；B. \\(\\cos1-1\\)；C. \\(1-2\\sin1\\)；D. \\(\\sin1-1\\)。",
+        "solution": [
+          "设 \\(F(t)=\\int_1^t\\frac{\\sin x}{x}\\,dx\\)，原式为 \\(\\int_0^1 F(t)\\,dt\\)。",
+          "方法一：分部积分。 \\[I=[tF(t)]_0^1-\\int_0^1tF'(t)\\,dt=-\\int_0^1\\sin t\\,dt=\\cos1-1.\\]",
+          "方法二：交换积分次序。 \\[I=-\\int_0^1dt\\int_t^1\\frac{\\sin x}{x}\\,dx=-\\int_0^1dx\\int_0^x\\frac{\\sin x}{x}\\,dt=\\cos1-1.\\]"
+        ],
+        "notes": [
+          "内层积分上下限反向，换限必须加负号；\\(\\sin x/x\\) 在0处按连续延拓取1。",
+          "分部积分边界项为0，因为 F(1)=0。"
+        ],
+        "summary": "先将变上限积分整体视为函数。选B。",
+        "diagram": "triangle"
+      },
+      {
+        "question": "11月16日旧题（根据历史讨论恢复核心算式，完整选项未恢复）：\\[\\lim_{n\\to\\infty}\\sum_{i=1}^n\\sum_{j=1}^{2n}\\frac{2i+j}{n^3}.\\]",
+        "solution": [
+          "令 \\(x=i/n,\\ y=j/n\\)，步长均为 \\(1/n\\)，区域为 \\([0,1]\\times[0,2]\\)。",
+          "\\[I=\\int_0^1dx\\int_0^2(2x+y)\\,dy=\\int_0^1(4x+2)\\,dx=4.\\]"
+        ],
+        "notes": [
+          "与第17题对比：同为 j≤2n，但这里分母是 n，因此 y 上限是2。",
+          "历史讨论记录原题为选错误项，C项积分值2，其余为4；完整选项未核实，不补造。"
+        ],
+        "summary": "先整理为面积微元乘被积函数，再确定区域。",
+        "diagram": "rectangle"
+      },
+      {
+        "question": "11月16日旧题（根据历史讨论恢复已知条件及D项，非完整原卷）：设连续函数满足 \\(f(x,y)=f(y,x)\\)，讨论单位正方形积分的求和表达式。D项：\\[\\frac12\\lim_{n\\to\\infty}\\frac1{n^2}\\sum_{i=1}^{2n}\\sum_{j=1}^{i} f\\left(\\frac i{2n},\\frac j{2n}\\right).\\]",
+        "solution": [
+          "令 \\(x=i/(2n),y=j/(2n)\\)，则 \\(0\\le y\\le x\\le1,\\ \\Delta S=1/(4n^2)\\)。",
+          "D项系数为 \\(1/(2n^2)=2\\Delta S\\)，因此等于 \\[2\\int_0^1dx\\int_0^x f(x,y)\\,dy=\\int_0^1dx\\int_0^1 f(x,y)\\,dy.\\]"
+        ],
+        "notes": [
+          "求和上限 j=i 对应斜边 y=x。",
+          "历史记录答案D；其余选项未恢复。"
+        ],
+        "summary": "三角形黎曼和＋轮换对称性。",
+        "diagram": "square"
+      }
+    ]
   }
 ]
