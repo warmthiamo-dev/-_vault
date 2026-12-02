@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>第 4 章　指令系统 · 计算机组成原理</title><link rel="stylesheet" href="style.css"><nav><a href="../">408 首页</a><a href="index.html">组成原理</a><a href="compact.html">考点速览</a><a href="media/review.pdf">考点 PDF</a></nav><main><label class="mobile">章节 <select onchange="if(this.value) location.href=this.value"><option value="">选择章节</option><option value="ch1.html">第 1 章　计算机系统概述</option><option value="ch2.html">第 2 章　数据的表示和运算</option><option value="ch3.html">第 3 章　存储系统</option><option value="ch4.html">第 4 章　指令系统</option><option value="ch5.html">第 5 章　中央处理器</option><option value="ch6.html">第 6 章　总线</option><option value="ch7.html">第 7 章　输入输出系统</option></select></label><div class="layout"><aside><a href="ch1.html">第 1 章　计算机系统概述</a><a href="ch2.html">第 2 章　数据的表示和运算</a><a href="ch3.html">第 3 章　存储系统</a><a href="ch4.html">第 4 章　指令系统</a><a href="ch5.html">第 5 章　中央处理器</a><a href="ch6.html">第 6 章　总线</a><a href="ch7.html">第 7 章　输入输出系统</a></aside><div><section class="chapter" id="chapter4"><header class="section-title"><h2>第 4 章　指令系统</h2><p class="sub">选择题 17 道 · <a href="ch4.html#X089">X089</a>–X105　·　应用题 10 道 · <a href="ch4.html#Y013">Y013</a>–Y022</p></header>
+<article class="card"><h3>ISA、指令编码与寻址方式</h3><p><strong>解题方法</strong>　定长字段先确认位界。寄存器号 n 位最多 2ⁿ 个。扩展操作码按层扣除已占用的前缀，每层剩余前缀可展开。区分有效地址、寄存器内容与该地址的存储内容。</p><p><strong>易错条件</strong>　题设格式决定哪些字段共享。寄存器间接需读 M[R]；基址/变址先加偏移。用有符号偏移时先符号扩展。</p><p class="meta"><strong>练习</strong>　<a href="ch4.html#X089">X089</a>–<a href="ch4.html#X092">X092</a>、<a href="ch4.html#X094">X094</a>、<a href="ch4.html#X096">X096</a>–<a href="ch4.html#X105">X105</a>、<a href="ch4.html#Y013">Y013</a>、<a href="ch4.html#Y015">Y015</a>、<a href="ch4.html#Y020">Y020</a>　　<strong>原图详版</strong>　第 52–59 页，操作码与各类寻址</p></article>
+<article class="card"><h3>相对转移、函数调用与机器码</h3><p><strong>解题方法</strong>　先数当前指令长，再确定位移基准和尺度。常见题式为下一条地址加符号扩展偏移，若偏移以指令为单位还要乘指令字节数。call 保存返回地址，ret 据此恢复控制流。</p><p><strong>易错条件</strong>　Y014 是 PC+2+2×OFFSET；Y017 是下一条地址加字节位移；Y028 是 PC+4+4×OFFSET。指令长、地址步长和位移单位需分别读题。</p><p class="meta"><strong>练习</strong>　<a href="ch4.html#X093">X093</a>、<a href="ch4.html#X095">X095</a>、<a href="ch4.html#Y014">Y014</a>、<a href="ch4.html#Y016">Y016</a>–<a href="ch4.html#Y019">Y019</a>、<a href="ch5.html#Y028">Y028</a>　　<strong>原图详版</strong>　第 57、61 页，相对寻址与栈帧</p></article>
+<article class="card"><h3>从 C 语句还原寄存器与数据通路</h3><p><strong>解题方法</strong>　先写数组有效地址，再跟踪 slli→add→load→add 如何计算下标偏移、取元素并累加。CISC 清单中按指令地址数机器码字节，按题图的 ISA 拼字段。</p><p><strong>易错条件</strong>　Y020–Y021 的 slli 以题给功能码 010 编码。short 数组的每元素偏移乘 2，int 数组乘 4。</p><p class="meta"><strong>练习</strong>　<a href="ch4.html#Y016">Y016</a>–<a href="ch4.html#Y022">Y022</a>　　<strong>原图详版</strong>　第 56–59、68–70 页，寻址与 R/I 型通路</p></article>
+</section><figure><h3>R 型、I 型与 LOAD / STORE 数据通路</h3><video controls playsinline preload="none" poster="media/isa.jpg" src="media/isa.mp4"></video><figcaption><a href="media/isa.pdf">打开原图标注 PDF</a></figcaption></figure><h2>选择题答案与依据</h2><table><tr><th>题号 · 原卷页</th><th>年份</th><th>选项</th><th>依据</th></tr><tr id="X089"><td class="qcol">X089 · 18</td><td>2017</td><td class="ans">A</td><td>5 位主操作码能容纳 29 个三地址码，并用剩余前缀扩展二地址码；至少 23 位，按字节取 24 位。</td></tr><tr id="X090"><td class="qcol">X090 · 18</td><td>2022</td><td class="ans">B</td><td>I、III 属于软件可见架构；周期与进位电路由实现决定。</td></tr><tr id="X091"><td class="qcol">X091 · 18</td><td>2022</td><td class="ans">D</td><td>剩 4 个二地址前缀，展开有 256 个一地址编码，余 2 个前缀再展开得 128 条。</td></tr><tr id="X092"><td class="qcol">X092 · 18</td><td>2025</td><td class="ans">B</td><td>指令字格式归 ISA；乘法器、控制器和内部通路归微架构。</td></tr><tr id="X093"><td class="qcol">X093 · 18</td><td>2009</td><td class="ans">C</td><td>取完两字节后 PC=2002H，再加 06H。</td></tr><tr id="X094"><td class="qcol">X094 · 18</td><td>2011</td><td class="ans">A</td><td>间接寻址读取指针；基址、相对、变址均有加偏移的步骤。</td></tr><tr id="X095"><td class="qcol">X095 · 19</td><td>2011</td><td class="ans">C</td><td>无符号严格大于要求减法无借位且非零，即 ¬(CF∨ZF)。</td></tr><tr id="X096"><td class="qcol">X096 · 19</td><td>2013</td><td class="ans">D</td><td>EA=1000H+2000H=3000H，操作数是 M[EA]=4000H。</td></tr><tr id="X097"><td class="qcol">X097 · 19</td><td>2014</td><td class="ans">A</td><td>两个寄存器号各 4 位，位移 32−8−8=16 位，按补码取范围。</td></tr><tr id="X098"><td class="qcol">X098 · 19</td><td>2016</td><td class="ans">C</td><td>先算 (I)+D，后从该地址读出有效地址。</td></tr><tr id="X099"><td class="qcol">X099 · 19</td><td>2017</td><td class="ans">D</td><td>用变址寄存器遍历下标或元素偏移。</td></tr><tr id="X100"><td class="qcol">X100 · 19</td><td>2018</td><td class="ans">B</td><td>(2100H−2000H)/8=32。</td></tr><tr id="X101"><td class="qcol">X101 · 20</td><td>2019</td><td class="ans">D</td><td>FF12H 符号扩展后与 F0000000H 相加得 EFFFFF12H；大端低字节在 +3。</td></tr><tr id="X102"><td class="qcol">X102 · 20</td><td>2020</td><td class="ans">A</td><td>操作码 6 位、寻址方式 2 位，地址字段 8 位，直接寻址为 0～255。</td></tr><tr id="X103"><td class="qcol">X103 · 20</td><td>2023</td><td class="ans">A</td><td>寻址方式区分寄存器直接和寄存器间接。</td></tr><tr id="X104"><td class="qcol">X104 · 20</td><td>2009</td><td class="ans">A</td><td>典型 RISC 多采用硬连线控制。</td></tr><tr id="X105"><td class="qcol">X105 · 20</td><td>2025</td><td class="ans">C</td><td>规则、简洁的指令格式和 LOAD/STORE 设计便于流水化。</td></tr></table><h2>应用题逐问解答</h2><article class="solution" id="Y013"><h3>Y013<span class="meta">2010 年 · 附件第 23 页</span></h3>
+<p>① OP 4 位，最多 16 种；寄存器号 3 位，最多 8 个。128 KiB÷2 B=2¹⁶ 个字，MAR、MDR 均至少 16 位。</p>
+<p>② 以已在取指后递增的 PC 为基准，补码偏移 −32768～32767 字，地址按机器位宽截取。</p>
+<p>③ 0010｜001｜100｜010｜101=2315H。目的地址用自增前的 R5，M[5678H]=68ACH；R5=5679H，PC 顺序加 1。</p>
+</article><article class="solution" id="Y014"><h3>Y014<span class="meta">2013 年 · 附件第 25 页</span></h3>
+<p>① 每条 2 B，顺序 PC 加 2，故按字节编址。OFFSET 最小 −128，目标为当前指令往前 127 条（相对下一条往前 128 条）。</p>
+<p>② C/Z/N=0/1/1，E3H=−29。NF=1 时转到 200EH−58=1FD4H；只有 CF=1 时不转，PC=200EH。</p>
+<p>③ C/Z/N=1/1/0，借位或结果为零。</p>
+<p>④ ①指令寄存器；②左移 1 位；③加法器，计算 PC+2+2×OFFSET。</p>
+</article><article class="solution" id="Y015"><h3>Y015<span class="meta">2021 年 · 附件第 27 页</span></h3>
+<p>① ALU 16 位，可寻址 2²⁰ B；IR/MAR/MDR 分别 16/20/8 位。</p>
+<p>② R 型 16 种，I 与 J 合计 63 种，通用寄存器 4 个。</p>
+<p>③ 01B2H：R[3]←R[1]−R[2]，结果 B04AH，不溢出；01B3H：R[3]←R[1]×R[2]，低 16 位 8290H，溢出。</p>
+<p>④ 符号扩展。</p>
+<p>⑤ J 型。</p>
+</article><article class="solution" id="Y016"><h3>Y016<span class="meta">2017 年 · 附件第 29 页</span></h3>
+<p>① CISC，指令长度可变，cmp 可直接使用存储器操作数。</p>
+<p>② 0040107FH−00401020H+1=96 B。</p>
+<p>③ 0−FFFFFFFFH 的低位结果为 1，无符号需借位，CF=1。</p>
+<p>④ 浮点编码由符号、阶码和尾数组成，shl 整体左移无法实现乘 2，应使用浮点运算。</p>
+</article><article class="solution" id="Y017"><h3>Y017<span class="meta">2019 年 · 附件第 31 页</span></h3>
+<p>① 总调用 10 次（含初次），第 16 行 call 递归。</p>
+<p>② 第 12 行 jle 为条件转移；第 16、20、30 行 call、jmp、ret 均改变控制流。</p>
+<p>③ 下一条为 0040102AH；目标减下一条为 −2AH=FFFFFFD6H，D6 FF FF FF 为小端。</p>
+<p>④ 13! 超出 int 最大值，题设机器截取低 32 位；返回类型改为至少 64 位的 long long，使递归乘法也按宽类型进行。</p>
+<p>⑤ 高 32 位不是低 32 位符号的扩展时 OF=1，后接按 OF 触发的溢出陷阱指令（如支持 INTO 的 x86）。</p>
+</article><article class="solution" id="Y018"><h3>Y018<span class="meta">2019 年 · 附件第 33 页</span></h3>
+<p>push 与 ret 的虚页号都是 00401H，在同一页。16 组，物理地址块内 [5:0]、组号 [9:6]、标记 [31:10]。call 的页内偏移 025H，索引位全处于页内，故只能在组 0 命中。</p>
+</article><article class="solution" id="Y019"><h3>Y019<span class="meta">2023 年 · 附件第 34 页</span></h3>
+<p>① mov 长 11 B，下一条为 004010B9H。</p>
+<p>② 都用相对寻址，jmp 的下一条 0040107BH 加 09H 得 00401084H。</p>
+<p>③ 源操作数是立即数 0AH，ecx=256i（64×4）；00 20 42 00 表示 00422000H，为小端。</p>
+<p>④ 前面已经从 00401H 同一虚页取指，正常连续执行时该取指不再缺页。</p>
+</article><article class="solution" id="Y020"><h3>Y020<span class="meta">2024 年 · 附件第 36 页</span></h3>
+<p>① 32 个寄存器，shamt 以 5 位表示 0～31。</p>
+<p>② ALUBsrc=0，F=1FDB9753H、OF=1、CF=1，无符号溢出看 CF。</p>
+<p>③ IR[31:25] 恒为 0，符号扩展和零扩展相同。</p>
+<p>④ Ext=1、ALUctr=000。</p>
+<p>⑤ 低 7 位 0000011 且功能码 010，rs1=1，imm=A04H 符号扩展为 FFFFFA04H，EA=FFFF9CD4H。</p>
+</article><article class="solution" id="Y021"><h3>Y021<span class="meta">2024 年 · 附件第 38 页</span></h3>
+<p>① 数组首地址 r3、i 在 r2、sum 在 r1。</p>
+<p>② i=5，EA=0013E004H，DC EC FF FF 为 FFFFECDCH，sum=0000000EH。页号 0013EH，数组从 0013DH 延续到 0013EH，至少两页。</p>
+<p>③ 按题图 funct3=010 拼出 00212213H；short 每元素 2 B，改为 slli r4,r2,1。</p>
+</article><article class="solution" id="Y022"><h3>Y022<span class="meta">2025 年 · 附件第 40 页</span></h3>
+<p>① R/Q/Y 初值 FFFFFFFFH、87654321H、000000FFH，计数器在控制逻辑。ALU 执行余数加、减除数，联合左移由移位通路完成。</p>
+<p>② x=00000000H 时任意被除数均异常；d[i]=80000000H 且 x=FFFFFFFFH 时商溢出。CPU 保存故障指令地址及必要状态，按异常类型取得处理入口并转入处理程序。</p>
+</article><p><a href="compact.html#chapter4">返回本章考点速览</a></p></div></div></main></html>
