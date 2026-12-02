@@ -180,7 +180,7 @@
   },
   {
     "date": "2026-12-02",
-    "subject": "高等数学 · 错题订正",
+    "subject": "高等数学 · 线性代数错题订正",
     "entries": [
       {
         "question": "第11题：反常积分方程，求 \\(A=\\int_1^{+\\infty}f(x)\\,dx\\)。由草稿得 \\(A=\\int_1^{+\\infty}x^3e^{-x^2}\\,dx+A\\int_1^{+\\infty}\\frac{dx}{x(1+x)}\\)。",
@@ -215,6 +215,20 @@
           "原解乘积求导思路正确，但对 \\(z^2\\) 关于 x 求偏导时漏乘 \\(z_x\\)。正确为 \\(\\partial(z^2)/\\partial x=2zz_x\\)，故第二项含 \\(z_x^2\\)，而不是 \\(z_x\\)。"
         ],
         "summary": "链式法则错误：z 是 x、y 的隐函数；每次对含 z 的式子关于 x 求偏导，都要检查内层导数。"
+      },
+      {
+        "question": "第16题：设 \\(\\alpha,\\beta\\) 为相互正交的三维单位列向量，\\(A=3\\alpha\\alpha^T-2\\beta\\beta^T+\\alpha\\beta^T+\\beta\\alpha^T\\)，求二次型 \\(f(x)=x^TAx\\) 在正交变换下的标准形。",
+        "solution": [
+          "利用 \\(\\alpha^T\\alpha=\\beta^T\\beta=1,\\ \\alpha^T\\beta=\\beta^T\\alpha=0\\)，得到 \\(A\\alpha=3\\alpha+\\beta,\\ A\\beta=\\alpha-2\\beta\\)。",
+          "取同时垂直于二者的单位向量 \\(\\gamma\\)，则 \\(A\\gamma=0\\)。令正交矩阵 \\(P=(\\alpha,\\beta,\\gamma)\\)，则 \\[P^TAP=\\begin{pmatrix}3&1&0\\\\1&-2&0\\\\0&0&0\\end{pmatrix}.\\]",
+          "特征方程为 \\(-\\lambda(\\lambda^2-\\lambda-7)=0\\)，故特征值为 \\(\\frac{1+\\sqrt{29}}2,\\frac{1-\\sqrt{29}}2,0\\)。标准形：\\[\\boxed{f=\\frac{1+\\sqrt{29}}2y_1^2+\\frac{1-\\sqrt{29}}2y_2^2}.\\]"
+        ],
+        "notes": [
+          "错误一：将 \\(\\alpha\\beta^T,\\beta\\alpha^T\\) 当成零。正交性只说明内积 \\(\\alpha^T\\beta=0\\)，外积是秩为1的非零三阶矩阵。",
+          "错误二：由 \\(\\alpha^T\\alpha=1\\) 错将 \\(3\\alpha\\alpha^T\\) 写成元素全为3的矩阵。若 \\(\\alpha=(a,b,c)^T\\)，则 \\(a^2+b^2+c^2=1\\)，而 \\[\\alpha\\alpha^T=\\begin{pmatrix}a^2&ab&ac\\\\ab&b^2&bc\\\\ac&bc&c^2\\end{pmatrix}.\\]",
+          "原解对全1矩阵求特征值的结果 3、0、0 本身正确，但所求矩阵并非题目中的 A。"
+        ],
+        "summary": "概念性错误：区分内积（标量）与外积（矩阵）；遇到向量外积构造的矩阵，优先右乘已知正交单位向量，再利用内积为0或1化简。"
       }
     ]
   }
