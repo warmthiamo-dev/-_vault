@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="2027 考研 408 四科的错因、订正、历史追问和复做要点。">
+  <title>个人薄弱点复盘 · 408</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f3f6f5;
+      --paper: #fff;
+      --ink: #203b35;
+      --soft: #4d645c;
+      --accent: #176458;
+      --line: #dbe5df;
+      --tint: #eaf3ef;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-block-start: 9rem; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.7 system-ui, -apple-system, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { color: var(--ink); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { max-width: 1040px; margin-inline: auto; padding-inline: clamp(12px, 3vw, 28px); }
+    header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .45rem 1rem;
+      padding-block: .65rem;
+      font-size: .92rem;
+    }
+    nav a { display: inline-flex; align-items: center; min-height: 2.2rem; }
+    nav .home { font-weight: 700; }
+    .intro { margin-block: 1.5rem 2rem; }
+    h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; }
+    h2 { margin: 0; font-size: clamp(1.45rem, 3.5vw, 1.85rem); }
+    h3 { margin: 1.2rem 0 .6rem; font-size: 1.1rem; }
+    h4 { margin: 0; font-size: 1.05rem; line-height: 1.45; }
+    .scope, .source { color: var(--soft); font-size: .9rem; }
+    .scope { max-width: 75ch; margin-block: .75rem 1rem; }
+    .priorities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; padding: 0; list-style: none; }
+    .priorities li { padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 7px; background: var(--paper); font-size: .92rem; }
+    .priorities a { display: block; font-weight: 700; }
+    .definitions { margin-block: .7rem 0; font-size: .9rem; }
+    .definitions summary { color: var(--accent); cursor: pointer; }
+    .definitions p { margin-block: .25rem 0; }
+    .subject {
+      margin-block: 2rem;
+      padding-block-start: 1rem;
+      border-top: 2px solid var(--accent);
+    }
+    .entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+    article {
+      padding: .9rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--paper);
+      min-width: 0;
+    }
+    article p { margin: .4rem 0 0; }
+    .article-title { display: flex; align-items: flex-start; gap: .55rem; }
+    .status {
+      display: inline-block;
+      flex: none;
+      padding: .12rem .45rem;
+      border-radius: 5px;
+      background: var(--tint);
+      color: #27574a;
+      font-weight: 700;
+      font-size: .77rem;
+    }
+    .status[data-status="错因"], .status[data-status="自述"] {
+      background: #f5e9d9;
+      color: #744314;
+    }
+    .status[data-status="复测"] {
+      background: #e9eef3;
+      color: #354b61;
+    }
+    .practice {
+      margin-top: .65rem;
+      padding: .55rem .65rem;
+      background: var(--tint);
+      border-radius: 6px;
+      font-size: .94rem;
+    }
+    footer { border-top: 1px solid var(--line); padding-block: 1rem; }
+    @media (max-width: 680px) {
+      .entries, .priorities { grid-template-columns: minmax(0, 1fr); }
+      nav { column-gap: .75rem; }
+    }
+    @media print {
+      header, footer { display: none; }
+      body { background: white; font-size: 10pt; }
+      .entries { display: block; }
+      article { break-inside: avoid; margin-block: .4rem; }
+      .subject { break-before: page; }
+      .scope, .source { color: black; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="复盘目录">
+      <a class="home" href="../">408 首页</a>
+      <a href="#data-structure">数据结构</a>
+      <a href="#operating-system">操作系统</a>
+      <a href="#computer-organization">计算机组成原理</a>
+      <a href="#computer-network">计算机网络</a>
+    </nav>
+  </header>
+  <main class="wrap" id="top">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">408 个人薄弱点复盘</h1>
+      <p class="scope">2026 年 12 月 3 日增订。可定位的记录主要集中在 10 月 20 日至 12 月 3 日。按日期、原答、题号和专题复查后，仍未找到 10 月 20 日前可核对的 408 作答。各条保留日期与题号或关键词，便于回查。</p>
+      <ul class="priorities" aria-label="四科优先复盘点">
+        <li><a href="#data-structure">数据结构</a> 链表中点与判空、枚举初始化、遍历复杂度</li>
+        <li><a href="#operating-system">操作系统</a> PV、银行家算法、CLOCK、文件回收</li>
+        <li><a href="#computer-organization">计算机组成原理</a> 编址、机器码、补码、Cache 位段</li>
+        <li><a href="#computer-network">计算机网络</a> 封装与 NAT、路由、RTT 与传播时延</li>
+      </ul>
+      <details class="definitions">
+        <summary>记录标签说明</summary>
+        <p><b>错因</b> 具体误判或漏步。 <b>自述</b> 明确说过不熟。 <b>订正</b> 对话已有更正或后续正确表述。 <b>追问</b> 有具体卡点。 <b>复测</b> 练过该专题，独立作答证据较少。</p>
+      </details>
+    </section>
+    <section class="subject" id="data-structure" aria-labelledby="data-structure-title">
+      <h2 id="data-structure-title">数据结构</h2>
+      <h3>把思路写成能覆盖边界的代码</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>2019 真题 · 链表重排与中点</h4>
+          </div>
+          <p class="source">11/26 · 单链表中点与重排</p>
+          <p>你有“找中点 → 摘取后半段节点 → 插入前半段”的思路。手推 1→2→3→4 时，你能指出自己的 p 最终应指向 3。修订集中在快指针判空顺序、奇数长度时慢指针是否多走，以及循环结束取 mid=p。</p>
+          <p class="practice"><strong>复做要点</strong>　用 0、1、2、4、5 个结点分别手推。先写所需的中点定义，再检查断链、插入和尾结点。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>连续子序列 · 三层循环与边界</h4>
+          </div>
+          <p class="source">11/26 · 暴力解法讲解</p>
+          <p>你说“三层循环过程有些难理解”，最后选用 len 的写法。卡点在每个下标到底枚举什么，以及何时将一段的和清零。</p>
+          <p class="practice"><strong>复做要点</strong>　让 len 枚举段长，起点 i 满足 i+len≤n，内部只加这一段。用全负数组检查最大值的初始化。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>数组暴力枚举 · 每轮累加量的作用域</h4>
+          </div>
+          <p class="source">11/26 · 2020 三元组与 2025 乘积最大值讨论</p>
+          <p>历史订正记录指出，乘积题的暴力写法漏掉对 max/min 的逐轮初始化。三元组题也涉及先把枚举范围写清楚，再计算各组合的量。</p>
+          <p class="practice"><strong>复做要点</strong>　先给每个变量标“本轮”或“全局”，再用两轮结果差异很大的小数组检查是否把上一轮的值带了过来。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>顺序存储二叉树 · 中序遍历复杂度</h4>
+          </div>
+          <p class="source">11/27–11/28 · 二叉树高度算法与手推</p>
+          <p>你问模拟中序为何是 O(n) 而非 O(log n)。已讨论过：遍历时间按访问量计，递归栈按树高计。你也敲定了 BST 用中序加 pre，树高用后序。</p>
+          <p class="practice"><strong>复做要点</strong>　分别说出顺序数组扫描、只递归可达结点的计数口径。对同一棵树同时报遍历时间和栈空间。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>图 · BFS 适用条件、最短路与关键路径</h4>
+          </div>
+          <p class="source">10/21、11/11、11/28、12/03 · 图论与第 42 题</p>
+          <p>你追问 BFS 例子是否带权、邻接表怎么写，以及 Bellman-Ford 每轮扫描哪些边。AOE 两次要求拆开事件表与活动表，近期第 42 题仍在练。</p>
+          <p class="practice"><strong>复做要点</strong>　BFS 按边数分层，单位权图可用来算最短路。AOE 事件 ve 正推取最大、vl 逆推取最小，再按边算 e、l。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>散列失败 ASL、堆和 KMP 的手推</h4>
+          </div>
+          <p class="source">11/10 · 散列表第 21/23 题／12/02 · 堆与 KMP</p>
+          <p>你反复问失败 ASL，大根堆则追问下滤时 break 的作用范围和排序稳定性。KMP 的普通 next 与 nextval 已按模式串重算，结果见第 8 页。B+ 树、红黑树与中后缀表达式有复习点名。</p>
+          <p class="practice"><strong>复做要点</strong>　散列先圈出可作为初始地址的位置，DEL 继续探测。堆画出父子下标。KMP 手推前统一下标与 next 定义。</p>
+        </article>
+      </div>
+      <h3>补查记录</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>KMP · 普通 next 与 nextval 分开验算</h4>
+          </div>
+          <p class="source">12/02 · 演示大根堆手推</p>
+          <p>按检索片段给出的模式串 a b a a b a b，以及从 1 开始、next[1]=0 的约定，你填的普通 next 是 0112134，第 5 位应为 2。前四个字符 abaa 的最长相等真前后缀是 a。你填的 nextval=0102104 正确。</p>
+          <p class="practice"><strong>复做要点</strong>　普通 next 为 0112234。第 5 位的 b 与回退位置 2 的 b 相同，nextval[5] 继续跳到 nextval[2]=1。此前把普通 next 判为全对的反馈需要更正。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>DFS 邻接表递归 · 返回后继续扫哪条边</h4>
+          </div>
+          <p class="source">11/11 · 图遍历和邻接表 DFS</p>
+          <p>你问递归代码没写 return，是不是递归到尽头后就直接执行 p-&gt;next。卡点是递归调用返回的位置，以及父层和子层分别保存哪个邻接指针。</p>
+          <p class="practice"><strong>复做要点</strong>　在递归栈画出每一层的顶点和 p。子层扫完邻接表后自然返回，父层从递归调用后的语句继续，并推进自己那一层的 p。</p>
+        </article>
+      </div>
+    </section>
+    <section class="subject" id="operating-system" aria-labelledby="operating-system-title">
+      <h2 id="operating-system-title">操作系统</h2>
+      <h3>同步、死锁与中断</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>PV · 数量条件、互斥与前驱关系</h4>
+          </div>
+          <p class="source">11/06、11/28–11/30 · 临界区／生产者消费者／前驱图</p>
+          <p>你曾在同线程 B→C 上多加 V(AB)，也问过生产者能穿插时是否还要 mutex。满缓冲区中，先拿缓冲区 mutex 再等 empty，会让消费者无法进临界区。</p>
+          <p class="practice"><strong>复做要点</strong>　画两条线：跨线程前驱完成后 V，后继前 P，初值通常为 0。共享缓冲区单次修改用互斥，整批连续执行是另一层约束。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>第 45 题 · 从题意写成可判分的同步代码</h4>
+          </div>
+          <p class="source">12/01、12/03 · 第 45 题手写检查</p>
+          <p>你在不同记录中提交过第 45 题写法。12/03 又专门问题干指定 signal 时可否写 PV。记号疑问与算法本身分别判断，题号在不同试卷上可能重用。</p>
+          <p class="practice"><strong>复做要点</strong>　按题干直接写 wait/signal，标明每个量的含义、初值和配对位置。同步和互斥分别检查，最后模拟一次阻塞。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>死锁预防与银行家算法</h4>
+          </div>
+          <p class="source">11/28–11/29 · 第 11、12 题</p>
+          <p>第 11 题曾把有序分配资源对应到互斥。第 12 题曾把各类资源数量合计再比较。两处都是条件选错，前者看资源申请顺序，后者看资源类型。</p>
+          <p class="practice"><strong>复做要点</strong>　有序申请破坏循环等待。银行家算法用 Need≤Work 逐分量比较，完成一个进程后回收其 Allocation。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>陷入指令的执行位置与返回地址</h4>
+          </div>
+          <p class="source">11/29–12/01 · 系统调用／每日问答</p>
+          <p>你曾把陷入后的内核态和发出陷入指令的状态混在一起，随后已能说出缺页时当前指令未完成，调页后重试第 i 条，以及经典题设下陷入、外部中断返回下一条。</p>
+          <p class="practice"><strong>复做要点</strong>　复测时标三项：触发时所在状态、响应时保存的断点、返回后重试还是继续。外部中断的 i+1 按题设在第 i 条执行完成后响应。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>中断三个阶段与进程状态</h4>
+          </div>
+          <p class="source">11/29–12/02 · 中断响应／处理／返回</p>
+          <p>你已能指出关中断属于响应、开中断后可发生嵌套。在 P 等待 I/O、Q 正执行时发生中断的变式里，有一次答成保存 P 的现场。先找被打断的进程，再判断唤醒谁以及是否调度。</p>
+          <p class="practice"><strong>复做要点</strong>　画阻塞 read → 设备中断 → 唤醒 → 就绪 → 获得 CPU。逐步标出谁在执行、中断开关状态和是否真的换进程。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>调度、共享内存与线程模型</h4>
+          </div>
+          <p class="source">11/06、11/21、11/28–11/30 · 诊断题与每日问答</p>
+          <p>11/06 基础诊断五题全对。时间片题里，你正确指出 C 在 3 秒到达。每日问答里也已主动说出共享内存不天然互斥。线程多对多时的实际并行数、唤醒后是否立即运行，适合继续用场景复测。</p>
+          <p class="practice"><strong>复做要点</strong>　先列到达、入队、抢占三个时刻，再画甘特图。多对多线程题同时核对可运行线程、内核线程和 CPU 核心数。</p>
+        </article>
+      </div>
+      <h3>虚拟内存、文件系统与设备</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>CLOCK 换页后拼接了旧页框</h4>
+          </div>
+          <p class="source">11/29 · 物理地址拼接题</p>
+          <p>页长 1 KiB，偏移为 10 位。订正记录中，CLOCK 选出 0x0C 页框，你拼接时使用了 0x0A，得到 0x2A31，正确结果为 0x3231。错因落在取哪一个页框。</p>
+          <p class="practice"><strong>复做要点</strong>　用三列写清被换出的页、腾出的页框、新页页表项。用页框号左移再加偏移，并核对低 10 位保留。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>二级页表范围和各标志位</h4>
+          </div>
+          <p class="source">11/29 第 14 题／11/30 TLB 与 CLOCK 三问</p>
+          <p>第 14 题曾把题设的映射范围算成 1 MiB，订正为 4 MiB。做 TLB/页表题时也多次核对缺页、访问位、修改位。你后来已能说出页内偏移和物理页框内偏移一一对应。</p>
+          <p class="practice"><strong>复做要点</strong>　区分页表页的存储大小和它覆盖的虚拟空间。先看 TLB，再看页表项是否有效。改进 CLOCK 用修改位考虑写回代价。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>目录项、打开表、inode 与删除回收</h4>
+          </div>
+          <p class="source">11/05、11/21、11/28 · 文件系统与链接题</p>
+          <p>你早期追问 FCB、目录项和 inode 的关系，之后在硬链接删除、已经打开的 fd 是否仍能读及何时回收上出现失分。共享偏移也反复确认过。</p>
+          <p class="practice"><strong>复做要点</strong>　画 fd → 打开文件实例 → inode。独立 open 的偏移通常各自维护，dup/fork 可共享打开实例。最后一个硬链接删除且打开引用消失后才回收。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>磁盘格式化与空闲空间管理</h4>
+          </div>
+          <p class="source">11/05、11/29–11/30 · 成组链接与每日问答</p>
+          <p>你早期说成组链接法没看懂，12/01 对分配跨组仍答“第一问不知道”，回收时答“再开一个组”。格式化题曾把空闲空间管理结构的建立归到分区。</p>
+          <p class="practice"><strong>复做要点</strong>　按物理格式化、分区、逻辑格式化、安装顺序口述。再各走一遍位图分配/回收和成组链接法跨组分配。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>混合索引、FAT 与磁盘地址计算</h4>
+          </div>
+          <p class="source">11/29–11/30 · 多级索引／模拟卷 D 第 30 题</p>
+          <p>你将模拟卷 D 第 30 题的二进制拆分主动加入复习，并追问二进制左移为何在右侧补 0、簇号怎样转成柱面/磁头/扇区。多级索引与 FAT 要按题设的驻留条件计访盘。</p>
+          <p class="practice"><strong>复做要点</strong>　先把簇号换成线性扇区号，再按几何参数整除取余。一次分解的基数为 20 时，直接做除法，位段截取适用于 2 的幂。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>磁盘调度与 I/O 路径</h4>
+          </div>
+          <p class="source">11/21–11/30 · SSTF／scanf 阻塞／DMA 与中断</p>
+          <p>SSTF 同距规则、磁道移动量，以及输入从驱动、内核缓冲到用户缓冲的路径都进入过复习。现有记录能确定练过这些场景，具体失分证据较少。</p>
+          <p class="practice"><strong>复做要点</strong>　对 SSTF 每步重算到当前磁头的距离，并按题设解同距。I/O 题逐步标明进程状态、数据所在缓冲区和谁负责搬运。</p>
+        </article>
+      </div>
+      <h3>补查记录</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>命令接口、程序接口与 read 进入内核</h4>
+          </div>
+          <p class="source">11/26、12/01 · 每日操作系统问答</p>
+          <p>你把命令接口答成面向程序，对 read 为什么进内核曾从访问地址空间解释。两次问答都涉及同一组区分。</p>
+          <p class="practice"><strong>复做要点</strong>　命令接口面向用户，程序接口供应用程序请求系统服务。read 进入内核是为了请求读取服务，strlen 遍历用户态字符串即可完成。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>第二类虚拟机的宿主和实时系统目标</h4>
+          </div>
+          <p class="source">11/25 · VMM 与三类操作系统</p>
+          <p>你答对第一类 VMM 直接运行在硬件上，第二类答成部署在“加了一个虚拟的系统”上。又把多道批处理的目标说成并发，把实时系统说成及时处理任务。</p>
+          <p class="practice"><strong>复做要点</strong>　画硬件、宿主 OS、第二类 VMM 和客户 OS 的位置。区分多道提高利用率与吞吐量、分时强调交互、实时要求满足截止时间。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>成组链接法 · 分配跨组与回收组满</h4>
+          </div>
+          <p class="source">11/05、12/01 · 每日操作系统问答</p>
+          <p>12/01 三问中，你已能说明空闲块号用磁盘块记录，但没答出当前组即将耗尽如何继续分配。回收时的“再开一个组”还缺组间链接怎么接。</p>
+          <p class="practice"><strong>复做要点</strong>　分配到链块时先读下组记录，再交出该块。回收遇当前组满，用回收块保存旧组记录，并把该块接入新的当前组。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>模拟卷 D 第 30 题 · 簇号与柱面路线</h4>
+          </div>
+          <p class="source">11/30 · 模拟试卷 D 第 30 题</p>
+          <p>原题每柱面 4 磁道、每磁道 20 扇区、每簇 2 扇区，磁头起于柱面 2。簇 66 与 140 对应的柱面同距，题设规定同距先到，先服务 66。</p>
+          <p class="practice"><strong>复做要点</strong>　簇序为 66→35→140→171，柱面为 2→1→0→3→4，总移动 6。簇 140 的首扇区为 280，地址为柱面 3、磁头 2、扇区 0。</p>
+        </article>
+      </div>
+    </section>
+    <section class="subject" id="computer-organization" aria-labelledby="computer-organization-title">
+      <h2 id="computer-organization-title">计算机组成原理</h2>
+      <h3>地址单位、机器级执行与补码</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>字节、字、芯片位宽与地址引脚</h4>
+          </div>
+          <p class="source">11/01、11/03、11/17 · DRAM／交叉编址／数组与 PC</p>
+          <p>DRAM 题曾提出“11+6”，把整机选择位和芯片引脚放在一起。你也明确说 DIV/MOD 应用场景不熟，追问四体交叉例中 19÷4 的商代表什么。</p>
+          <p class="practice"><strong>复做要点</strong>　先写整体地址的单位，再标会被译码的片选位和复用的行列地址。低位交叉时余数选体、商为体内地址。PC 增量按编址单位换算。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>补码边界、借位与溢出</h4>
+          </div>
+          <p class="source">11/01、12/03 · CF/OF／最小负数</p>
+          <p>你问过正数减负数为何会有借位，还问为什么 8 位最小负数是 1000 0000。卡点在相同位模式按无符号、带符号及标志位规则会有不同解释。</p>
+          <p class="practice"><strong>复做要点</strong>　用最高位权 -128 验证 1000 0000。先写原始位运算，再分别按无符号借位和有符号溢出规则解释，CF 极性以题设为准。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="自述">自述</span>
+            <h4>汇编、机器指令字段和指令长度</h4>
+          </div>
+          <p class="source">10/27 · 2024 第 46 题／11/01 · 2017 指令格式</p>
+          <p>你明确说过汇编与机器指令转换薄弱。2024 题中已能选择 add r5,r2,r3 的对应选项。2017 扩展操作码题里，你对位数提出质疑，助手也曾修正自己的答案。</p>
+          <p class="practice"><strong>复做要点</strong>　遮住答案，从题给的格式表填 rs1、rs2、rd 和功能字段，再双向解码。区分理论最小位数、题设编码约束和选项位宽。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>地址转换到 Cache · 单位、位段、访问对象</h4>
+          </div>
+          <p class="source">10/27、11/26–11/30 · 数组跨页／二级页表与 Cache</p>
+          <p>你问过数组地址为什么跨两页，并连续追问物理页框与主存块的关系、偏移为何用字节，以及拼接后的物理地址怎样继续拆 Cache 字段。</p>
+          <p class="practice"><strong>复做要点</strong>　先列访问区间的首尾字节地址，分别取 VPN。得到物理地址后按 Cache 参数拆标记、组号、块内偏移。页框和主存块各用题给大小。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>单总线微操作、调用栈与流水线</h4>
+          </div>
+          <p class="source">10/29、11/17、11/23–11/26 · sub 指令／CALL、RET</p>
+          <p>你问过 sub R1,R3,(R2) 的执行周期数，也练过 esp/ebp、返回地址和递归压栈。重点是能从数据通路或栈图推演每拍动作，现有记录以追问为主。</p>
+          <p class="practice"><strong>复做要点</strong>　按题规定的源、目的顺序写出 RTL，再画每拍总线占用。流水线另画 IF/ID/EX/MEM/WB，标明数据产生、使用和旁路时机。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>中断硬件动作与浮点舍入</h4>
+          </div>
+          <p class="source">11/23–11/29 · IEEE 754／计组与 OS 中断</p>
+          <p>你明确追问过计组和 OS 各自考什么、关中断与开中断分别在哪里。浮点就近舍入、逻辑与算术移位也有讨论，暂无足够独立答题记录判断是否常错。</p>
+          <p class="practice"><strong>复做要点</strong>　用同一道中断题分别口述硬件微操作和 OS 调度。浮点复测选一组刚好半 ULP 的例子，检查最近偶数的选择。</p>
+        </article>
+      </div>
+      <h3>补查记录</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>单总线的执行周期与流水线 EX</h4>
+          </div>
+          <p class="source">10/29、11/23 · 单总线 sub / inc</p>
+          <p>你明确问过同一条 sub 为何在单总线图下要数多拍，而流水线的 EX 通常画成一拍。此前讨论按该图给出 sub 4 拍、inc 3 拍，具体仍以题图通路和限制为准。</p>
+          <p class="practice"><strong>复做要点</strong>　先列访存、暂存、ALU、写回，再按总线占用分拍。流水线五阶段图里的 EX 只描述该阶段，另列访存与写回。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>四体交叉启动间隔与浮点舍入</h4>
+          </div>
+          <p class="source">10/29、11/17 · 存储体冲突／float32</p>
+          <p>历史例题的 A0→A4→A1→A5 是四体低位交叉。收录的是助手已更正的示例；该例与 IEEE 754 题都缺少可确认的个人错答，适合复做。</p>
+          <p class="practice"><strong>复做要点</strong>　存取周期 4 s、启动间隔 1 s 时，按序最早启动为 0、4、5、9 s，完成于 13 s。float32 在 2²⁴ 附近用 2²⁴+1 检查最近偶数。</p>
+        </article>
+      </div>
+    </section>
+    <section class="subject" id="computer-network" aria-labelledby="computer-network-title">
+      <h2 id="computer-network-title">计算机网络</h2>
+      <h3>分层封装、路由与链路边界</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>跨路由器时哪些字段变化</h4>
+          </div>
+          <p class="source">10/20–10/23 · NAT／端到端封装</p>
+          <p>曾认为源 IP 到下一跳会换成路由器 IP，后来你已确认无 NAT 时源/目的 IP 端到端保留，MAC 逐跳更换。你还自述过各层数据流动能理解，协议名称与封装关系容易混淆。</p>
+          <p class="practice"><strong>复做要点</strong>　画一条主机到远端服务器的路径，逐跳填写源/目的 IP、MAC、TTL。再加一条 DNAT 例子，标出目的地址改写点。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>路由算法与题干度量</h4>
+          </div>
+          <p class="source">10/21、11/24–11/25 · RIP／OSPF／距离向量题</p>
+          <p>你曾把 Bellman-Ford 理解成沿当前最短边走，也曾把给出费用和跳数的题理解为 OSPF/RIP 混合。后一题依题给相同度量计算 min(6+5, 2+12)=11，下一跳为 A。早期演示确实遗漏了扫边步骤。</p>
+          <p class="practice"><strong>复做要点</strong>　Dijkstra 每轮选暂定距离最小的未确定顶点。Bellman-Ford 反复松弛边，距离向量题按邻居通告加本地链路代价。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>链路状态洪泛和 BGP 前缀通告</h4>
+          </div>
+          <p class="source">11/24–11/25 · RIP/OSPF/eBGP 原拓扑演示</p>
+          <p>你能指出洪泛刚开始时一跳邻居先收到，继续追问 C 何时收到。BGP 图里你追问某条前缀从哪里来，以及把 ORIGIN 中的 IGP 与 iBGP/eBGP 会话混在一起。</p>
+          <p class="practice"><strong>复做要点</strong>　沿图标每一跳何时收到通告。把通告前缀、下一跳、会话类型和 ORIGIN 属性逐栏写。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>以太网争用期、广播范围与传播条件</h4>
+          </div>
+          <p class="source">11/24、12/03 · 以太网／卫星链路小问</p>
+          <p>你追问为何由时延得到最短帧长、10→100 Mb/s 后哪些量会变，以及“忽略以太网内传播时延”是否也适用于其他链路。也问过交换机为何隔离冲突域但仍转发广播。</p>
+          <p class="practice"><strong>复做要点</strong>　把题设忽略的范围标在拓扑上。争用期用往返传播时间，帧发送时间至少覆盖争用期。广播范围按 VLAN 和三层边界划分。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>CIDR 与 ARP、DHCP 的触发条件</h4>
+          </div>
+          <p class="source">10/20、11/25、12/03 · 子网前缀与跨网段通信</p>
+          <p>你主动用二进制共同前缀判断同一子网，并要求把 ARP、DHCP 接到同一拓扑里。当前记录中，VLAN/ARP 第 11 题能定位；DHCP 以流程理解练习为主。</p>
+          <p class="practice"><strong>复做要点</strong>　在拓扑里标掩码、VLAN 与默认网关。先划网络/广播地址，再写跨网段第一跳 ARP 查询的目标是下一跳接口。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>无线链路、编码与首部辨认</h4>
+          </div>
+          <p class="source">11/20–11/25 · 802.11／物理层图解</p>
+          <p>RTS/CTS/NAV、隐藏站和差分曼彻斯特都有讨论，但可核对的个人错答较少。建议用换图复测，看是否能跟踪哪个站在什么时候保持静默。</p>
+          <p class="practice"><strong>复做要点</strong>　根据谁收到 RTS 或 CTS 标 NAV，并在图上指出为什么听不到发送方的站仍可能听到接收方。</p>
+        </article>
+      </div>
+      <h3>传输、确认与应用层时序</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>累计 RTT：分清发完、到达与确认</h4>
+          </div>
+          <p class="source">11/07 · 计网 A 卷第 29 题第 4 问</p>
+          <p>你追问为什么是 4 个 RTT。你的发送批次 1、2、4、3 可以保留。该题到 3 RTT 发出最后一批，到 4 RTT 收到该批确认及零窗口通告。另有按第几个 ACK 与按第几个 RTT 更新 cwnd 的追问。</p>
+          <p class="practice"><strong>复做要点</strong>　先圈计时终点和窗口更新事件。画时间轴，按题意区分第几个 ACK、哪一轮发送和接收端何时通告。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>等速存储转发与链路计时</h4>
+          </div>
+          <p class="source">12/03 · 分组转发计算与等速链路</p>
+          <p>你要求用时序解释每条链路传输速率相等的情形。这个问题适合用首包贯穿与后续分组的间隔来复测，尤其要单独处理是否忽略传播时延。</p>
+          <p class="practice"><strong>复做要点</strong>　等长、等速、存储转发且无额外排队限制时，M 段链路、N 个分组，时间为 (M+N−1)L/R 加各段传播时延之和。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="订正">订正</span>
+            <h4>TCP 序号、流量控制与拥塞窗口</h4>
+          </div>
+          <p class="source">10/24、12/01 · 第 7 个 ACK／FIN 与第 39 题</p>
+          <p>你主动说出 FIN 不带数据仍消耗一个序号，并要求在第 39 题里解释。第 7 个 ACK 的讨论中你追问 ssthresh=4 的限制，说明会主动检查慢开始何时结束。</p>
+          <p class="practice"><strong>复做要点</strong>　逐个列 seq、负载长度、SYN/FIN 和 ACK。区分允许在途量 min(rwnd,cwnd) 与当前还可发的数据量。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>GBN/SR 窗口和卫星链路利用率</h4>
+          </div>
+          <p class="source">11/24–12/03 · 滑窗图／卫星链路 GBN</p>
+          <p>你一直要求把窗口边界、发送和确认画在图上。12/03 的卫星链路题还需要明确题面排除的是哪段传播时延，再决定利用率周期。</p>
+          <p class="practice"><strong>复做要点</strong>　先算一帧发送时延和单向传播时延，标首帧 ACK 最早何时返回。再用窗口大小算可连续发送多少帧，并按序号空间检查上限。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>DNS、HTTP、FTP 与 UDP</h4>
+          </div>
+          <p class="source">11/07、11/21–11/25 · 应用层综合拓扑</p>
+          <p>10/23 你追问 HTTP/1.0 非持续连接“可并行又怎样”。11/25 又问本地 DNS 命中是否仍耗 1 RTT，以及查询返回 IP 后怎样连接。DNS 的具体计数见第 9 页。</p>
+          <p class="practice"><strong>复做要点</strong>　画 DNS 查询、TCP 握手、HTTP 请求/响应的先后。明确哪些连接复用或并行。FTP 分别标控制连接与数据连接。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="复测">复测</span>
+            <h4>UDP 校验和与 TCP/UDP 的计时条件</h4>
+          </div>
+          <p class="source">11 月协议图解／12/03 题图第 39 题</p>
+          <p>10/22 你问伪首部“既不向下传，也不向上传”，接收方怎样校验，UDP 又怎样取得源和目的 IP。接收端根据 IP 层交付的信息重建伪首部。12/03 第 39 题可另复查握手计时。</p>
+          <p class="practice"><strong>复做要点</strong>　校验和写出伪首部、UDP 首部与数据，按 16 位做反码加法。比较 TCP/UDP 时按题面画是否需要握手、发送起点和到达终点。</p>
+        </article>
+      </div>
+      <h3>补查记录</h3>
+      <div class="entries">
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="错因">错因</span>
+            <h4>2020 统考第 16 题 · NAT 两侧公网地址</h4>
+          </div>
+          <p class="source">10/21 · 综合拓扑第 16 题</p>
+          <p>手写复盘中混过 203.10.2.2 和 203.10.2.6。请求外网段上，R3 改写源为 203.10.2.6，R2 对外地址 203.10.2.2 是目的，进入 R2 后目的改为服务器私网地址。</p>
+          <p class="practice"><strong>复做要点</strong>　给请求和响应各画一行。分别核对哪端改源、哪端改目的，并注明回答的是改写前还是改写后。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>UDP 伪首部 · 发送与接收分别从哪里取字段</h4>
+          </div>
+          <p class="source">10/22 · UDP 校验和</p>
+          <p>你追问伪首部没有作为 UDP 数据传输，接收方怎样检验，以及 UDP 怎样取到 IP 源和目的地址。卡点在理解用于计算的字段如何跨层提供。</p>
+          <p class="practice"><strong>复做要点</strong>　发送端从网络层相关信息构造，接收端按收到的 IP 数据报信息重建。写出 IPv4 源地址、目的地址、协议号与 UDP 长度，再带入校验。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>TCP 乱序缓存与累计确认</h4>
+          </div>
+          <p class="source">10/22 · 主机 B 接收哪些块</p>
+          <p>你问 201–300 丢失后，B 收到 301–500 应如何处理。在题设允许缓存乱序段时，收到后续字节时 ACK 仍指向缺口，直到缺口补齐。</p>
+          <p class="practice"><strong>复做要点</strong>　画收到字节的区间。缺 201–300 时累计 ACK 为 201。补齐后，如果 301–500 已缓存，累计 ACK 可直接到 501。</p>
+        </article>
+        <article>
+          <div class="article-title">
+            <span class="status" data-status="追问">追问</span>
+            <h4>DNS 访问次数与 HTTP 并行连接</h4>
+          </div>
+          <p class="source">10/23、11/25 · HTTP/1.0／www.abc.123.com</p>
+          <p>明确问过 www.abc.123.com 的访问次数、本地 DNS 缓存命中是否仍需 1 RTT，以及 HTTP/1.0 允许并行后怎么计时。缓存位置和统计范围是这几问共同的条件。</p>
+          <p class="practice"><strong>复做要点</strong>　各级独立授权且无缓存的原题里，主机到本地 DNS 加四次外部查询，共 5 次查询、10 个 DNS 报文。另算 TCP 握手及对象请求。</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="#top">回到页首</a></div></footer>
+</body>
+</html>
