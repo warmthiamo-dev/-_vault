@@ -71,9 +71,16 @@
       "answer": "四条跨线程依赖各设初值0信号量，前驱V后继P；同线程顺序不额外设信号量。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "mastered",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "pass",
+          "note": "用户明确表示前驱关系PV已掌握，不再考察。"
+        }
+      ],
+      "nextReview": null,
+      "excludeFromDrill": true
     },
     {
       "id": "OS-007",
