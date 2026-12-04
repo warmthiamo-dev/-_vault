@@ -450,8 +450,14 @@
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
       "status": "review",
-      "history": [],
-      "nextReview": null
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "incorrect",
+          "error": "存储体归属正确，但忽略不允许重排，提前执行A1，并将4拍存取周期误当成1拍，得3拍而非13拍。"
+        }
+      ],
+      "nextReview": "2026-12-05"
     },
     {
       "id": "CO-011",
