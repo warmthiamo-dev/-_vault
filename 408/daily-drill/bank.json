@@ -429,9 +429,15 @@
       "answer": "此处间距2，正好中点，选有效数最低位偶数。",
       "source": "408/computer-organization/ch2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "correct",
+          "note": "正确识别舍弃位1、保留最低位0，恰好中点不进位，结果2^24；中点表述需规范。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-007",
