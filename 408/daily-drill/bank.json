@@ -633,9 +633,15 @@
       "answer": "R1←R3−M[R2]；按题图先访存、暂存R3、ALU减法、写回；单总线分时供双操作数，具体拍数依图。",
       "source": "408/computer-organization/ch5.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "partial",
+          "error": "不会独立列执行阶段RTL；理解单总线不能同时输出两个操作数及Y暂存作用，Z保存结果待后续写回的表述需规范。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     },
     {
       "id": "CO-022",
