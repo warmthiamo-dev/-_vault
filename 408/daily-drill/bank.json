@@ -271,9 +271,16 @@
       "answer": "二级间接首项；FAT查链不额外访盘，数据块访问按题设计。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "correct",
+          "error": null,
+          "note": "正确判断1036为二级间接首块，FAT驻内存查链不访盘，读取单个未缓存目标块访盘一次。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "OS-022",
