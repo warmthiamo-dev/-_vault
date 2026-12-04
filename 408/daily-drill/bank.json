@@ -83,9 +83,15 @@
       "answer": "不能，逐分量比较；能完成时Work加Allocation。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "partial",
+          "error": "理解试探分配后须检查安全序列，但未明确逐分量判断本题Need与Work，未给出Work+Allocation公式，混淆资源请求与安全性检查。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     },
     {
       "id": "OS-008",
