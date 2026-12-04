@@ -384,9 +384,16 @@
       "answer": "30，CF=1（10<236），OF=0。",
       "source": "408/computer-organization/ch2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "correct",
+          "error": null,
+          "note": "正确区分无符号借位与有符号溢出，结果30，CF1 OF0。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-005",
