@@ -524,9 +524,15 @@
       "answer": "可以，查页表获得物理地址后Cache命中。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "partial",
+          "error": "正确描述查页表、页框号拼接偏移、Cache命中与未命中路径；未明确回答不发生缺页异常及TLB回填。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     },
     {
       "id": "CO-015",
