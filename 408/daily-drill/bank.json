@@ -221,9 +221,16 @@
       "answer": "仍可读；链接数和打开引用均消失后回收。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "correct",
+          "error": null,
+          "note": "正确说明fd仍可访问，硬链接计数和打开引用计数同时为0才回收；口述FTP按上下文理解为fd。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "OS-019",
