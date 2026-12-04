@@ -247,9 +247,15 @@
       "answer": "按经典栈式模型先读下组记录再交出链块；组满用回收块保存旧组并接入新组。具体按题设。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "result": "partial",
+          "error": "知道链块可分配和满组需新组，但误以为分配链块时需另找磁盘块保存下一组；未明确回收块保存旧满栈并成为新栈首项。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     },
     {
       "id": "OS-020",
