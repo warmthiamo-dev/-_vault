@@ -23,9 +23,15 @@
       "answer": "典型题设：缺页重试i，自陷和外中断继续i+1。",
       "source": "408/operating-system/detail/case-1.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "correct",
+          "note": "正确分类自陷、缺页、外部中断，正确判断返回i+1、i、i+1并解释重试原因。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "OS-003",
