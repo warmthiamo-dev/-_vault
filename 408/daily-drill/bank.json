@@ -115,8 +115,14 @@
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
       "status": "review",
-      "history": [],
-      "nextReview": null
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "incorrect",
+          "error": "未能回忆四必要条件及有序申请破坏循环等待；误认为死锁避免可能发生死锁；正确判断不安全不等于死锁。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     },
     {
       "id": "OS-009",
