@@ -489,15 +489,20 @@
       "answer": "0、4、5、9；最后13拍完成。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-04",
           "result": "incorrect",
           "error": "存储体归属正确，但忽略不允许重排，提前执行A1，并将4拍存取周期误当成1拍，得3拍而非13拍。"
+        },
+        {
+          "date": "2026-12-05",
+          "result": "partial",
+          "error": "存储体归属及A4时刻4启动正确；未独立给出A1、A5启动时刻及总耗时，时刻与经过周期表述混淆。"
         }
       ],
-      "nextReview": "2026-12-05"
+      "nextReview": "2026-12-07"
     },
     {
       "id": "CO-011",
