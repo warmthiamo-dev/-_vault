@@ -632,9 +632,15 @@
       "answer": "call保存返回地址并转移，ret恢复返回地址；递归只新增活动栈帧。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "partial",
+          "error": "正确判断call和ret的PC及递归不复制代码；未掌握返回地址压栈、弹栈及递归新增活动栈帧，混淆EBP。"
+        }
+      ],
+      "nextReview": "2026-12-07"
     },
     {
       "id": "CO-020",
