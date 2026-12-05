@@ -704,9 +704,15 @@
       "answer": "算术结果通常EX末可转发，load结果MEM末才有，典型五段紧邻使用仍停一拍。",
       "source": "408/computer-organization/ch5.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "correct",
+          "note": "理解R1数据相关、ADD EX末产生结果、LOAD MEM末取得数据及转发后仍停一拍；术语需区分流水段与寄存器。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-024",
