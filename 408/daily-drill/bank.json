@@ -150,15 +150,15 @@
       "answer": "可能错误访问页3；不一定命中，取决于是否填入TLB。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-05",
-          "result": "partial",
-          "error": "正确指出旧TLB导致访问虚页3，重试不一定命中；语音转录第二问不清晰，最后table未明确区分页表与TLB。"
+          "result": "correct",
+          "note": "用户确认三问均正确，先前语音转录不清导致误判。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-12"
     },
     {
       "id": "OS-012",
