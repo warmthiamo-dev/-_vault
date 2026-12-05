@@ -758,9 +758,15 @@
       "answer": "响应由硬件完成必要保存与关中断等，服务由软件完成，允许嵌套时保存现场后开中断，具体依架构。",
       "source": "408/computer-organization/ch7.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "correct",
+          "note": "正确区分硬件响应、软件处理、关中断阶段及先保存现场再开中断；知道隐指令非真正机器指令，规范为硬件微操作序列。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-029",
