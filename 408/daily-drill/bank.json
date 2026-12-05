@@ -271,9 +271,15 @@
       "answer": "163；若0空闲1占用则置0。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "correct",
+          "note": "正确列式5×32+3，回收1置0，反向整除取行、取模取列。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "OS-021",
