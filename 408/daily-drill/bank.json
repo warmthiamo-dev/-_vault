@@ -518,9 +518,15 @@
       "answer": "分时复用同组引脚；片选经外部译码，不等于芯片内部地址。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-05",
+          "result": "partial",
+          "error": "理解行列分时复用并举出12+12只需12根例子，但未独立算出10根；片选不接全部地址引脚结论正确，混淆译码器与三态门。"
+        }
+      ],
+      "nextReview": "2026-12-07"
     },
     {
       "id": "CO-012",
