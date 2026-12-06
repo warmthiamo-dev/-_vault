@@ -907,15 +907,20 @@
       "answer": "每块32个；100+⌊1000/32⌋=131；100是盘块起点而非inode起点。",
       "source": "408/weakness-review/index.html#q46",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "correct",
+          "note": "独立给出4KB/128B、1000除每块inode数取整再加100的正确算式，明确100为盘块起点而非inode编号起点。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-13"
     },
     {
       "id": "OS-029",
