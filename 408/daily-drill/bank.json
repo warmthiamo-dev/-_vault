@@ -836,9 +836,15 @@
       "answer": "集中占用、按需挪用周期、分时交替；CPU初始化与完成收尾。",
       "source": "408/computer-organization/ch7.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "partial",
+          "error": "三种方式核心区别正确，未解释DMA优先原因（外设实时性、避免数据丢失）。"
+        }
+      ],
+      "nextReview": "2026-12-08"
     },
     {
       "id": "CO-031",
