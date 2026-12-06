@@ -823,15 +823,20 @@
       "answer": "8位，64KB；按16位字编址128KB。地址线决定地址数量，编址方式决定每地址大小，不能推知物理存储字长。",
       "source": "408/weakness-review/index.html#q43",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "partial",
+          "error": "误将16根地址线乘8作为编址单元大小；容量公式及按字编址翻倍正确，理解地址数量与数据宽度独立，MDR关系需区分经典模型。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-08"
     },
     {
       "id": "CO-032",
