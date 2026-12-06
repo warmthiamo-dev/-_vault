@@ -375,7 +375,8 @@
           <p class="practice"><strong>复做要点</strong>　簇序为 66→35→140→171，柱面为 2→1→0→3→4，总移动 6。簇 140 的首扇区为 280，地址为柱面 3、磁头 2、扇区 0。</p>
         </article>
       </div>
-    </section>
+    <h3>12月6日真题订正</h3><div class="entries"><article id="q46"><div class="article-title"><span class="status" data-status="复测">复测</span><h4>2026 统考第46题 · inode定位、文件偏移与目录删除</h4></div><p class="source">2026-12-06 · 第46题照片</p><p>题设：目录项由文件名和inode号构成；盘块4KB，盘块号4B；inode表自100号盘块起占4096连续块，inode从0编号，每个128B，5直接、一级/二级/三级间接各1；两种位图0空闲1占用。dir(100)→dir1(201)→file(1000)，file大小30KB。问题：(1) file inode所在盘块？inode已在内存时访问偏移21460的一个字节最多访问几块？磁盘空间足够时最多创建多少文件？(2) 删除dir1需对哪些元数据执行哪些操作？</p><p class="practice"><strong>复做要点</strong>　每块32个inode，100+⌊1000/32⌋=131；不可先减100（混淆块号与inode号）。21460B=5×4096+980，逻辑块5走一级间接，最多2块；inode上限4096×32=131072（含目录）。递归删除且无其他引用时，file占8数据块+1索引块；回收file与dir1数据/索引块并将盘块位图置0，回收201、1000号inode并将inode位图置0，删dir中的dir1目录项、更新父目录元数据。普通非递归删除非空目录不成立。</p></article></div>
+</section>
     <section class="subject" id="computer-organization" aria-labelledby="computer-organization-title">
       <h2 id="computer-organization-title">计算机组成原理</h2>
       <h3>地址单位、机器级执行与补码</h3>
@@ -456,7 +457,8 @@
           <p class="practice"><strong>复做要点</strong>　存取周期 4 s、启动间隔 1 s 时，按序最早启动为 0、4、5、9 s，完成于 13 s。float32 在 2²⁴ 附近用 2²⁴+1 检查最近偶数。</p>
         </article>
       </div>
-    </section>
+    <h3>12月6日真题订正</h3><div class="entries"><article id="q43"><div class="article-title"><span class="status" data-status="复测">复测</span><h4>2026 统考第43题 · 主存单元与编址</h4></div><p class="source">2026-12-06 · 第43题相关追问（非完整原题）</p><p>16位计算机、按字节编址、存储器地址16位。追问：16位地址线时主存编址单元是多少位？按字与按字节有何区别？</p><p class="practice"><strong>复做要点</strong>　16位地址线决定2^16个地址；按字节编址每地址1B=8bit，最大64KB；若16位字长且按字编址则128KB。物理存储字长不能仅由按字节编址确定。</p></article><article id="q44"><div class="article-title"><span class="status" data-status="复测">复测</span><h4>2026 统考第44题（4） · 左移数据通路与ExtOp</h4></div><p class="source">2026-12-06 · 第44题照片</p><p>左移指令执行周期中，ALUBsrc、RegWsrc、RegDst、RegWr的取值各是什么？ExtOp是否可以与M型指令的ExtOp取值相同？为什么？</p><p class="practice"><strong>复做要点</strong>　ALUBsrc选2号端口（10），RegWsrc=1、RegDst=1、RegWr=1；扩展器输出作为移位控制输入，写回rt。M型12位符号扩展可与左移共用，前提是ALU仅取num字段，扩展不改变该有效字段。第43题完整格式被遮挡，暂不把num具体位号作为已核实原题记录。</p></article></div>
+</section>
     <section class="subject" id="computer-network" aria-labelledby="computer-network-title">
       <h2 id="computer-network-title">计算机网络</h2>
       <h3>分层封装、路由与链路边界</h3>
