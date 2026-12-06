@@ -935,15 +935,20 @@
       "answer": "B；21460=5×4096+980，逻辑块5，块内980B；一级间接索引块及数据块，共2次。",
       "source": "408/weakness-review/index.html#q46",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "correct",
+          "note": "正确说明字节单位、整除4KiB得到逻辑块5、一级间接加数据块共2次；块内偏移未手算，补充取余980B。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-13"
     },
     {
       "id": "OS-030",
