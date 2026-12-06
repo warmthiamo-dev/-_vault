@@ -809,6 +809,132 @@
       "status": "review",
       "history": [],
       "nextReview": null
+    },
+    {
+      "id": "CO-031",
+      "subject": "CO",
+      "topic": "主存编址",
+      "question": "16位地址线、按字节编址，一个编址单元多少位？最大容量？若16位字长按字编址呢？",
+      "answer": "8位，64KB；按16位字编址128KB。地址线决定地址数量，编址方式决定每地址大小，不能推知物理存储字长。",
+      "source": "408/weakness-review/index.html#q43",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "CO-032",
+      "subject": "CO",
+      "topic": "左移数据通路",
+      "question": "2026第44题(4)，左移指令的ALUBsrc、RegWsrc、RegDst、RegWr分别如何取值？",
+      "answer": "10、1、1、1；选择扩展器、ALU结果、rt目的寄存器并允许写入。",
+      "source": "408/weakness-review/index.html#q44",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "CO-033",
+      "subject": "CO",
+      "topic": "ExtOp",
+      "question": "为什么左移指令可以与12位有符号offset的M型指令共用ExtOp？",
+      "answer": "ALU仅使用移位量有效字段，12位符号扩展不改变该字段；不必将整个扩展结果解释为移位量。",
+      "source": "408/weakness-review/index.html#q44",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "OS-028",
+      "subject": "OS",
+      "topic": "inode定位",
+      "question": "inode表自100号盘块起，块4KB，每inode128B且从0编号，1000号inode在哪块？为什么不能先减100？",
+      "answer": "每块32个；100+⌊1000/32⌋=131；100是盘块起点而非inode起点。",
+      "source": "408/weakness-review/index.html#q46",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "OS-029",
+      "subject": "OS",
+      "topic": "文件偏移与访盘",
+      "question": "盘块4KB，5直接地址项，inode已在内存，访问文件偏移21460的字节，偏移单位、逻辑块号、块内偏移与最多访盘数？",
+      "answer": "B；21460=5×4096+980，逻辑块5，块内980B；一级间接索引块及数据块，共2次。",
+      "source": "408/weakness-review/index.html#q46",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "OS-030",
+      "subject": "OS",
+      "topic": "inode数量",
+      "question": "inode表占4096块，每块4KB，每inode128B，磁盘空间足够时最多多少文件？",
+      "answer": "4096×32=131072个inode，对应文件对象数量上限，含目录。",
+      "source": "408/weakness-review/index.html#q46",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
+    },
+    {
+      "id": "OS-031",
+      "subject": "OS",
+      "topic": "目录删除",
+      "question": "dir(100)→dir1(201)→file(1000)，file 30KB，块4KB、5直接地址。递归删除dir1时回收哪些块、修改哪些元数据？",
+      "answer": "无其他引用时file回收8数据块和1间接索引块，另回收dir1占用块；两种位图对应位置0，回收201和1000号inode，删除dir中dir1目录项并更新父目录元数据。",
+      "source": "408/weakness-review/index.html#q46",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "result": "review",
+          "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        }
+      ],
+      "nextReview": "2026-12-06"
     }
   ]
 }
