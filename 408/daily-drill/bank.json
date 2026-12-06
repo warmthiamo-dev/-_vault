@@ -120,15 +120,20 @@
       "answer": "循环等待；不安全不等于已经死锁。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-05",
           "result": "incorrect",
           "error": "未能回忆四必要条件及有序申请破坏循环等待；误认为死锁避免可能发生死锁；正确判断不安全不等于死锁。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "correct",
+          "note": "独立回忆四必要条件，正确判断循环等待、不安全不必然死锁及预防与避免区别；补充试探分配。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-13"
     },
     {
       "id": "OS-009",
