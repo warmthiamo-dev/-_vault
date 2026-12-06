@@ -889,15 +889,20 @@
       "answer": "ALU仅使用移位量有效字段，12位符号扩展不改变该字段；不必将整个扩展结果解释为移位量。",
       "source": "408/weakness-review/index.html#q44",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "correct",
+          "note": "正确解释高位符号扩展不改变低位num有效字段；具体位号未核实，不计评分。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-13"
     },
     {
       "id": "OS-028",
