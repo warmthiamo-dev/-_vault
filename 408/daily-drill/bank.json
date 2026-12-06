@@ -108,9 +108,14 @@
           "date": "2026-12-04",
           "result": "partial",
           "error": "理解试探分配后须检查安全序列，但未明确逐分量判断本题Need与Work，未给出Work+Allocation公式，混淆资源请求与安全性检查。"
+        },
+        {
+          "date": "2026-12-06",
+          "result": "partial",
+          "error": "正确逐类比较Need与Work并判断B不足；误写Work减Need，遗漏进程完成后释放全部资源，正确为Work加Allocation。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-08"
     },
     {
       "id": "OS-008",
