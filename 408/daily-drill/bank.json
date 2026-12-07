@@ -991,6 +991,132 @@
         }
       ],
       "nextReview": "2026-12-06"
+    },
+    {
+      "id": "CO-034",
+      "subject": "CO",
+      "topic": "寄存器可见性",
+      "question": "PC为何可见而IR、MAR、MDR不可见？PSW可见是否意味着用户态可任意修改？",
+      "answer": "PC属于ISA状态，转移指令可控制；IR/MAR/MDR是内部实现。PSW部分位受特权限制，PC也不一定能直接读写。",
+      "source": "408/weakness-review/index.html#co-1207-reg",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-035",
+      "subject": "CO",
+      "topic": "数据通路",
+      "question": "解释数据通路与控制器、总线区别；ADD R1,R2,R3（R3为目的）如何走？",
+      "answer": "数据通路负责传送、加工、存储；控制器发控制信号；总线是其中的传输部件。R1/R2→ALU加法→R3。",
+      "source": "408/weakness-review/index.html#co-1207-datapath",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-036",
+      "subject": "CO",
+      "topic": "异常检测",
+      "question": "为什么数据通路包含异常检测？OF=1一定触发异常吗？",
+      "answer": "运算部件产生结果和状态/异常信号，控制器按ISA规则改变流程；OF=1不一定触发异常。",
+      "source": "408/weakness-review/index.html#co-1207-exception",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-037",
+      "subject": "CO",
+      "topic": "I/O接口与驱动器",
+      "question": "I/O接口、设备驱动器、驱动程序有何区别？三个接口寄存器用途？",
+      "answer": "接口硬件协调主机与设备通信；硬件驱动器直接驱动设备；驱动程序是软件。数据寄存器传数据，状态寄存器查状态，控制寄存器发命令。",
+      "source": "408/weakness-review/index.html#co-1207-io",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-038",
+      "subject": "CO",
+      "topic": "补码减法",
+      "question": "8位补码计算4−(−5)，为什么B为负数也全位取反加1？",
+      "answer": "A=00000100，B=11111011，~B=00000100，加1=00000101，相加=00001001即9。固定字长舍弃最高进位，另判有符号溢出。",
+      "source": "408/weakness-review/index.html#co-1207-sub",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-039",
+      "subject": "CO",
+      "topic": "总线通信",
+      "question": "同步、异步、半同步、分离式区别？三种互锁方式？",
+      "answer": "同步按统一时钟；异步靠握手；半同步有时钟且可插等待；分离式请求与响应分开、等待期间释放总线。",
+      "source": "408/weakness-review/index.html#co-1207-bus",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "CO-040",
+      "subject": "CO",
+      "topic": "有符号补码左移溢出",
+      "question": "8位补码左移3位怎样判断溢出？为什么只看最终符号位不够？",
+      "answer": "原最高4位完全相同才不溢出。逐次左移符号位依次A、B、C、D，每次不变要求A=B=C=D；数学范围−16≤x≤15。",
+      "source": "408/weakness-review/index.html#co-1207-shift",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        }
+      ],
+      "nextReview": "2026-12-07"
     }
   ]
 }
