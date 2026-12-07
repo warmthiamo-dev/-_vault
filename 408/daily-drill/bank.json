@@ -1077,15 +1077,20 @@
       "answer": "A=00000100，B=11111011，~B=00000100，加1=00000101，相加=00001001即9。固定字长舍弃最高进位，另判有符号溢出。",
       "source": "408/weakness-review/index.html#co-1207-sub",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "correct",
+          "note": "独立准确复述补码减法全位取反加1及符号位与次高位进位异或、真值范围两种溢出判断；因口述不便免逐位计算，未核验具体位串。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-14"
     },
     {
       "id": "CO-039",
