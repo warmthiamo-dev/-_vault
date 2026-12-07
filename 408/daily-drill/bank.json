@@ -1117,6 +1117,60 @@
         }
       ],
       "nextReview": "2026-12-07"
+    },
+    {
+      "id": "OS-032",
+      "subject": "OS",
+      "topic": "开机与控制权转移",
+      "question": "计算机通电后CPU首先执行什么？从固件到用户环境依次发生哪些事情？内核何时装入主存？",
+      "answer": "CPU复位，PC指向硬件规定的固件入口；执行BIOS/UEFI进行硬件初始化并选择启动设备；执行引导程序，定位并装入内核到RAM，将控制权交给内核；内核建立内存、中断、驱动、调度等机制，启动系统服务和用户环境。",
+      "source": "408/operating-system/compact.html#c1-p2",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "OS-033",
+      "subject": "OS",
+      "topic": "BIOS、ROM与RAM",
+      "question": "BIOS是ROM吗？ROM、CPU、RAM、磁盘在开机时各负责什么？为何不能首先运行磁盘上的内核？",
+      "answer": "BIOS是固件程序，ROM是存储硬件；传统BIOS存于ROM，现代固件常存于Flash。ROM保存非易失固件，CPU取指执行，RAM提供运行空间，磁盘保存引导程序及内核。刚上电内核尚未装入RAM，CPU从规定固件入口取指。",
+      "source": "408/operating-system/compact.html#c1-p2",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        }
+      ],
+      "nextReview": "2026-12-07"
+    },
+    {
+      "id": "OS-034",
+      "subject": "OS",
+      "topic": "两类引导路径",
+      "question": "传统BIOS/MBR和UEFI/GPT的典型引导路径分别是什么？日常开机是否需要重新格式化？",
+      "answer": "传统BIOS→MBR启动代码→后续引导程序→内核；UEFI→ESP中的EFI程序→系统启动管理器→内核（具体实现可不同）。日常开机读取已有分区及引导内容，不重新格式化或分区。",
+      "source": "408/operating-system/compact.html#c1-p2-boot",
+      "priority": "high",
+      "status": "review",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "review",
+          "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        }
+      ],
+      "nextReview": "2026-12-07"
     }
   ]
 }
