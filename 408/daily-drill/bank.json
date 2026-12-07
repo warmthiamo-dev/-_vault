@@ -196,8 +196,14 @@
       "source": "408/operating-system/detail/case-3.html",
       "priority": "high",
       "status": "review",
-      "history": [],
-      "nextReview": null
+      "history": [
+        {
+          "date": "2026-12-07",
+          "result": "incorrect",
+          "error": "明确不会；混淆页表自身大小、覆盖空间、页表张数和占用页框数，讲解后仍未独立算出地址位段。结合用户上传2026第28题三级页表对照讲解。"
+        }
+      ],
+      "nextReview": "2026-12-08"
     },
     {
       "id": "OS-013",
