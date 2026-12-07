@@ -1082,15 +1082,20 @@
       "answer": "运算部件产生结果和状态/异常信号，控制器按ISA规则改变流程；OF=1不一定触发异常。",
       "source": "408/weakness-review/index.html#co-1207-exception",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "partial",
+          "error": "正确说明ALU检测溢出并向控制器发信号、控制器改变流程；误认为OF=1必然触发异常，需区分ISA规定与状态标志。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-09"
     },
     {
       "id": "CO-037",
