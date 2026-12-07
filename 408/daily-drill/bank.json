@@ -1033,15 +1033,20 @@
       "answer": "数据通路负责传送、加工、存储；控制器发控制信号；总线是其中的传输部件。R1/R2→ALU加法→R3。",
       "source": "408/weakness-review/index.html#co-1207-datapath",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "correct",
+          "note": "独立正确区分数据通路、控制器和总线，正确给出R1/R2→ALU→R3；补充数据通路属于CPU而非控制器。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-14"
     },
     {
       "id": "CO-036",
