@@ -1108,15 +1108,20 @@
       "answer": "原最高4位完全相同才不溢出。逐次左移符号位依次A、B、C、D，每次不变要求A=B=C=D；数学范围−16≤x≤15。",
       "source": "408/weakness-review/index.html#co-1207-shift",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "partial",
+          "error": "最高k+1位全相同规则正确；1101第一次左移符号变0的推演错误，实际第二次变0，第三次恢复1，补充反例。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-09"
     },
     {
       "id": "OS-032",
