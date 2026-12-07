@@ -41,15 +41,20 @@
       "answer": "保存Q；P进入就绪，是否运行取决于调度。",
       "source": "408/operating-system/detail/case-1.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-05",
           "result": "partial",
           "error": "误认为磁盘中断保存P现场，混淆P阻塞切换与Q运行时中断；正确回答P就绪及调度不一定立即运行P。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "correct",
+          "note": "独立正确区分Q运行时中断保存Q、P阻塞切换时保存P上下文、P唤醒就绪不一定立即运行。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-14"
     },
     {
       "id": "OS-004",
