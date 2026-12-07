@@ -1126,15 +1126,20 @@
       "answer": "同步按统一时钟；异步靠握手；半同步有时钟且可插等待；分离式请求与响应分开、等待期间释放总线。",
       "source": "408/weakness-review/index.html#co-1207-bus",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "partial",
+          "error": "同步、异步正确，分离式理解等待期间释放总线；半同步不会；不互锁基本正确，半互锁与全互锁未准确说明双方撤销信号的条件。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-09"
     },
     {
       "id": "CO-040",
