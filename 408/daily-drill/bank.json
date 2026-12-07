@@ -281,7 +281,7 @@
       "answer": "按经典栈式模型先读下组记录再交出链块；组满用回收块保存旧组并接入新组。具体按题设。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-04",
@@ -297,9 +297,14 @@
           "date": "2026-12-06",
           "result": "assisted_correct",
           "note": "讲解后主动复述分配6、5、4及下一组入栈、回收30保存旧清单，核心正确；补充先读后分配及新栈仅[30]。保留次日独立复测。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "correct",
+          "note": "独立复述链块清单读入内存、分配后栈12/18/19/20、回收30保存旧栈且新栈仅30，四问正确；语音转录块号8按块号栈理解。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-14"
     },
     {
       "id": "OS-020",
