@@ -1141,15 +1141,20 @@
       "answer": "CPU复位，PC指向硬件规定的固件入口；执行BIOS/UEFI进行硬件初始化并选择启动设备；执行引导程序，定位并装入内核到RAM，将控制权交给内核；内核建立内存、中断、驱动、调度等机制，启动系统服务和用户环境。",
       "source": "408/operating-system/compact.html#c1-p2",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "partial",
+          "error": "正确区分BIOS程序和ROM硬件、CPU执行固件；误认为PC初值由BIOS决定，实际由硬件复位机制决定；未掌握引导程序加载内核、控制权转移和内核初始化。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-09"
     },
     {
       "id": "OS-033",
