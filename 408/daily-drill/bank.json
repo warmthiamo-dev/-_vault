@@ -1100,15 +1100,20 @@
       "answer": "接口硬件协调主机与设备通信；硬件驱动器直接驱动设备；驱动程序是软件。数据寄存器传数据，状态寄存器查状态，控制寄存器发命令。",
       "source": "408/weakness-review/index.html#co-1207-io",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "本轮讨论后用户要求加入复盘，尚未独立复测，不计错题。"
+        },
+        {
+          "date": "2026-12-07",
+          "result": "correct",
+          "note": "正确区分接口、驱动器硬件与驱动程序软件，正确说明数据、状态、控制寄存器及读取状态判断就绪；补充打印机通常接收打印数据。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-14"
     },
     {
       "id": "CO-038",
