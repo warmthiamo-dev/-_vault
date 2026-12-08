@@ -1303,19 +1303,24 @@
       "id": "OS-034",
       "subject": "OS",
       "topic": "两类引导路径",
-      "question": "传统BIOS/MBR和UEFI/GPT的典型引导路径分别是什么？日常开机是否需要重新格式化？",
-      "answer": "传统BIOS→MBR启动代码→后续引导程序→内核；UEFI→ESP中的EFI程序→系统启动管理器→内核（具体实现可不同）。日常开机读取已有分区及引导内容，不重新格式化或分区。",
+      "question": "传统BIOS/MBR的典型引导路径是什么？日常开机是否需要重新格式化？",
+      "answer": "传统BIOS→MBR启动代码→后续引导程序→内核；日常开机读取已有分区及引导内容，不重新格式化或分区。",
       "source": "408/operating-system/compact.html#c1-p2-boot",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "correct",
+          "note": "用户明确取消UEFI/GPT小问，后续不考；传统引导总体正确，区分固件与自举装入程序后更准确；正确说明安装准备顺序及日常开机不重新格式化。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-15"
     }
   ]
 }
