@@ -107,7 +107,7 @@
       "answer": "不能，逐分量比较；能完成时Work加Allocation。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "partial",
+      "status": "mastered",
       "history": [
         {
           "date": "2026-12-04",
@@ -123,9 +123,14 @@
           "date": "2026-12-08",
           "result": "partial",
           "error": "正确逐资源比较Need与Work，B不足不能选；未明确完成后Work=Work+Allocation，混淆临时分配与净回收。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "pass",
+          "note": "用户明确要求标记掌握，理解分配回收机制，不强制背公式，暂不复测。"
         }
       ],
-      "nextReview": "2026-12-10"
+      "nextReview": null
     },
     {
       "id": "OS-008",
@@ -444,9 +449,15 @@
       "answer": "IC×CPI/f；仅其他因素不变才成立。",
       "source": "408/computer-organization/ch1.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "CPU时间公式与CPI含义正确，知道主频翻倍不一定加速两倍，但未能说明IC和CPI须保持不变。"
+        }
+      ],
+      "nextReview": "2026-12-10"
     },
     {
       "id": "CO-002",
