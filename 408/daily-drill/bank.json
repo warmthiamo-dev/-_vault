@@ -780,9 +780,15 @@
       "answer": "PC→MAR，读主存→MDR，MDR→IR；PC按指令长度更新。",
       "source": "408/computer-organization/ch5.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "PC和IR功能正确，知道PC需更新，但将MAR地址寄存器和MDR数据寄存器功能互换，取指RTL顺序错误，遗漏M[MAR]读主存；PC+1仅适用于指令长度为一个编址单位，须按题设换算。"
+        }
+      ],
+      "nextReview": "2026-12-10"
     },
     {
       "id": "CO-023",
