@@ -1016,15 +1016,20 @@
       "answer": "4096×32=131072个inode，对应文件对象数量上限，含目录。",
       "source": "408/weakness-review/index.html#q46",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "correct",
+          "note": "独立正确计算每块32个inode，4096块共2^17个inode，文件对象数量上限正确。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-15"
     },
     {
       "id": "OS-031",
