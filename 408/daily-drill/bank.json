@@ -691,9 +691,15 @@
       "answer": "写直达更新下层，写回延迟到替换等时机；脏块替换需写回。",
       "source": "408/computer-organization/ch3.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "correct",
+          "note": "独立正确解释全写法、写回法、脏位置1及干净块替换无需写回。"
+        }
+      ],
+      "nextReview": "2026-12-15"
     },
     {
       "id": "CO-016",
