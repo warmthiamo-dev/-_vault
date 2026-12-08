@@ -240,9 +240,15 @@
       "answer": "FIFO不刷新，LRU刷新；空框装入算缺页不算置换。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "FIFO与LRU淘汰对象正确；将空闲页框调入误判为置换，类比调度而非抢占。缺页不一定置换。"
+        }
+      ],
+      "nextReview": "2026-12-10"
     },
     {
       "id": "OS-015",
