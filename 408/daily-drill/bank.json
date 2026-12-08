@@ -1278,15 +1278,20 @@
       "answer": "BIOS是固件程序，ROM是存储硬件；传统BIOS存于ROM，现代固件常存于Flash。ROM保存非易失固件，CPU取指执行，RAM提供运行空间，磁盘保存引导程序及内核。刚上电内核尚未装入RAM，CPU从规定固件入口取指。",
       "source": "408/operating-system/compact.html#c1-p2",
       "priority": "high",
-      "status": "review",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-07",
           "result": "review",
           "note": "用户要求加入每日复盘，尚未独立复测。BIOS与ROM区别为本轮追问补充。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "正确区分BIOS固件与ROM硬件，知道复位PC、内核装入RAM及初始化；混淆固件入口与磁盘引导程序入口，误认为执行内核才获得特权指令权限，未明确磁盘保存引导程序和内核。"
         }
       ],
-      "nextReview": "2026-12-07"
+      "nextReview": "2026-12-10"
     },
     {
       "id": "OS-034",
