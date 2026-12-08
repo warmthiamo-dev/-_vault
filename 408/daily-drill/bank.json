@@ -856,9 +856,15 @@
       "answer": "前者组合时序逻辑，后者读取控制存储器中的微指令。",
       "source": "408/computer-organization/ch5.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "速度及修改难度正确；RISC/CISC典型对应关系记反，未说明硬布线逻辑产生控制信号及控制存储器读取微指令机制。"
+        }
+      ],
+      "nextReview": "2026-12-10"
     },
     {
       "id": "CO-025",
