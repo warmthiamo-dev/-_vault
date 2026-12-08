@@ -558,9 +558,15 @@
       "answer": "78 56 34 12；保证数组后续元素对齐。",
       "source": "408/computer-organization/ch2.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "correct",
+          "note": "大小端字节排列完全正确，理解填充是为了对齐并举出int四字节边界；补充结构体尾部填充保证数组后续元素对齐。"
+        }
+      ],
+      "nextReview": "2026-12-15"
     },
     {
       "id": "CO-009",
