@@ -494,9 +494,15 @@
       "answer": "FFFF8001H与00008001H。",
       "source": "408/computer-organization/ch2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "符号扩展FFFF8001H、零扩展00008001H及规则正确；两种无符号真值均将8000H的位权误算成2^12，实际为8×16^3=2^15。正确值分别为2^32−2^15+1与2^15+1。最大无符号数减差值方法可保留。"
+        }
+      ],
+      "nextReview": "2026-12-10"
     },
     {
       "id": "CO-006",
