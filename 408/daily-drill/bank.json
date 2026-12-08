@@ -118,9 +118,14 @@
           "date": "2026-12-06",
           "result": "partial",
           "error": "正确逐类比较Need与Work并判断B不足；误写Work减Need，遗漏进程完成后释放全部资源，正确为Work加Allocation。"
+        },
+        {
+          "date": "2026-12-08",
+          "result": "partial",
+          "error": "正确逐资源比较Need与Work，B不足不能选；未明确完成后Work=Work+Allocation，混淆临时分配与净回收。"
         }
       ],
-      "nextReview": "2026-12-08"
+      "nextReview": "2026-12-10"
     },
     {
       "id": "OS-008",
