@@ -473,9 +473,15 @@
       "answer": "双缓冲允许一块输入与另一块处理重叠，仍受慢阶段限制。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "正确解释速度差、双缓冲交替输入与搬出、吞吐受慢阶段约束。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "CO-001",
