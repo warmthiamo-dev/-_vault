@@ -994,9 +994,15 @@
       "answer": "不必相同，判优决定响应，屏蔽字可调整处理嵌套关系。",
       "source": "408/computer-organization/ch7.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "正确区分硬件响应判优与软件设置处理优先级，A先响应、C可嵌套A、中断屏蔽字均正确。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "CO-030",
@@ -1016,7 +1022,7 @@
         {
           "date": "2026-12-09",
           "result": "partial",
-          "note": "停止CPU访存及DMA优先避免缓冲溢出正确；将按需周期挪用误认为固定交替，交替访存需明确预分配时间片而非整块传完。"
+          "note": "停止CPU访存及DMA优先避免缓冲溢出正确；将按需周期挪用误认为固定交替，交替访存需明确预分配时间片而非整块传完。 补答已理解按需申请、CPU让出，但末尾仍将固定交替称为周期挪用，保留复测。"
         }
       ],
       "nextReview": "2026-12-11"
