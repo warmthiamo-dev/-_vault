@@ -443,9 +443,15 @@
       "answer": "磁盘输出井→内存输出缓冲→打印机；不等于。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "partial",
+          "note": "输出井外存正确，遗漏主存输出缓冲及输出进程路径；提交不等于完成、共享设备正确。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "OS-027",
