@@ -1281,7 +1281,7 @@
       "answer": "原最高4位完全相同才不溢出。逐次左移符号位依次A、B、C、D，每次不变要求A=B=C=D；数学范围−16≤x≤15。",
       "source": "408/weakness-review/index.html#co-1207-shift",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
@@ -1292,9 +1292,14 @@
           "date": "2026-12-07",
           "result": "partial",
           "error": "最高k+1位全相同规则正确；1101第一次左移符号变0的推演错误，实际第二次变0，第三次恢复1，补充反例。"
+        },
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "最高四位全相等规则正确，自构1001反例并指出首次移位溢出，11010010判断正确；上方字母对应记号有歧义，提醒应为A=B=C=D。"
         }
       ],
-      "nextReview": "2026-12-09"
+      "nextReview": "2026-12-16"
     },
     {
       "id": "OS-032",
