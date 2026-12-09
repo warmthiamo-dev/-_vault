@@ -264,9 +264,15 @@
       "answer": "检查段号及偏移界限和权限，段基址加偏移。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "partial",
+          "note": "两次越界检查及偏移300非法正确，基址加偏移思路正确但语音结果不明确；分页拼接与分段加法的对齐条件需巩固。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "OS-016",
