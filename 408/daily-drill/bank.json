@@ -473,9 +473,15 @@
       "answer": "预处理源、汇编、目标文件、可执行文件；ISA软件可见规范，微架构是实现。",
       "source": "408/computer-organization/ch1.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "partial",
+          "error": "ISA与微体系结构区别基本正确；误将编译输出记为.o，将链接器ld当作输出，未完整写出四阶段。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-003",
