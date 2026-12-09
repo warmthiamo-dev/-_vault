@@ -821,9 +821,15 @@
       "answer": "R、M[R]、M[基址或形式地址+变址]，按题设。",
       "source": "408/computer-organization/ch4.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "partial",
+          "note": "寄存器直接、间接及访存判断正确；变址算出EA=1200但漏取M[1200]=90。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-021",
