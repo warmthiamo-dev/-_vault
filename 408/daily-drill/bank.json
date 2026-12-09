@@ -564,9 +564,15 @@
       "answer": "高半部须是低半部符号扩展；正商超出最大值。",
       "source": "408/computer-organization/ch2.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "答出符号扩展核心及128超过127；补充明确高半部须等于低半部符号扩展。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "CO-008",
