@@ -922,9 +922,15 @@
       "answer": "IF与MEM争同一端口；分离I/D Cache可缓解。",
       "source": "408/computer-organization/ch5.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "partial",
+          "note": "结构冒险IF与MEM争用端口正确；遗漏分离I/D Cache机制，Load-Use误称写回主存，需区分资源冲突与数据依赖。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-026",
