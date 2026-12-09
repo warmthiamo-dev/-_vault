@@ -175,9 +175,15 @@
       "answer": "就绪队列与等待队列；是否抢占由策略决定。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "正确判断就绪队列、阻塞队列及唤醒是否抢占取决于调度算法。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "OS-011",
