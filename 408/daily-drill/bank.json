@@ -1012,7 +1012,7 @@
       "answer": "8位，64KB；按16位字编址128KB。地址线决定地址数量，编址方式决定每地址大小，不能推知物理存储字长。",
       "source": "408/weakness-review/index.html#q43",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
@@ -1026,11 +1026,11 @@
         },
         {
           "date": "2026-12-09",
-          "result": "partial",
-          "note": "开头误说字节编址单元16位，随后自行纠正为1B；两种容量公式及地址线与编址单位独立的解释正确，需稳定8bit概念。"
+          "result": "correct",
+          "note": "用户确认语音转录错误，原答按字节8位、按字16位，两种容量公式和编址机制正确；撤销此前扣分。"
         }
       ],
-      "nextReview": "2026-12-11"
+      "nextReview": "2026-12-16"
     },
     {
       "id": "CO-032",
