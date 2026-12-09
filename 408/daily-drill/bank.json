@@ -401,9 +401,15 @@
       "answer": "原内容通常被遮蔽而非删除；VFS统一接口并转发具体文件系统操作。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "正确解释挂载遮蔽非删除、卸载恢复及VFS统一接口封装，补充同一操作系统内不同文件系统。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "OS-023",
