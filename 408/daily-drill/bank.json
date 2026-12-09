@@ -958,9 +958,15 @@
       "answer": "50ns；减少重复地址开销。",
       "source": "408/computer-organization/ch6.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "5拍50ns、普通8拍、减少重复地址周期机制正确；第二问转录为80毫秒，暂按口误或转录错误不扣分，正确为80ns。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "CO-028",
