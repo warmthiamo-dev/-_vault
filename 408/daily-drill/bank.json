@@ -276,9 +276,15 @@
       "answer": "局部只从本进程允许的页框选择，全局可跨进程选择。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-09",
+          "result": "correct",
+          "note": "正确列出局部与全局置换候选页面，理解全局置换可能占用其他进程页框。"
+        }
+      ],
+      "nextReview": "2026-12-16"
     },
     {
       "id": "OS-017",
