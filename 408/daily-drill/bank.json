@@ -805,9 +805,15 @@
       "answer": "1004H-8=0FFCH。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "PC误更新为1008H而非1004H；位移单位4B正确，第二问符号写正但第三问用FFF8H正确表示16位-8，目标因PC错误得1000H；遗漏基准为更新后PC。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-019",
