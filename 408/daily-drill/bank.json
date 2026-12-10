@@ -211,7 +211,7 @@
       "answer": "4KiB，1024项覆盖4MiB。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
@@ -222,9 +222,14 @@
           "date": "2026-12-08",
           "result": "partial",
           "error": "正确算出每张二级页表1024项及自身4KiB；映射范围多乘一级页表的1024项，误答4GiB（整个两级体系），单张应为4MiB。"
+        },
+        {
+          "date": "2026-12-10",
+          "result": "correct",
+          "note": "独立正确写出4KiB、1024项、2^10×4KiB及10/10/12位，纠正此前单张映射范围误乘一级项数。"
         }
       ],
-      "nextReview": "2026-12-10"
+      "nextReview": "2026-12-17"
     },
     {
       "id": "OS-013",
