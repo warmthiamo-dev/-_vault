@@ -437,9 +437,15 @@
       "answer": "280号扇区，柱面3磁头2扇区0；20不能直接位截取。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "按簇直接除法正确，柱面3磁头2扇区0正确；未单独写逻辑扇区280，盘面与磁头术语需规范。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "OS-025",
