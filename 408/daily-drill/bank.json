@@ -745,9 +745,15 @@
       "answer": "两页；页框与Cache块是不同粒度，按各自大小拆位。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "区间长度遗漏+1，误以为数组长度除页面大小能判断跨页；正确识别页号1/2及偏移FFC/003；页框内块数公式正确未算64，误认为页框与Cache块同一存储单位。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-014",
