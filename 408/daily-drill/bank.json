@@ -169,9 +169,15 @@
       "answer": "各调用实例独立；有效地址可共享访问；非原子读改写可能交错。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "正确理解普通局部变量实例独立、传有效地址可共享访问、单核非原子a++不安全；未解释读改写交错，误认为两次均完成后结果可为0（教学交错模型仅1或2）；独立共享资源仅列局部/全局变量，遗漏PC、寄存器、栈、TCB及代码、堆、打开文件等。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "OS-010",
