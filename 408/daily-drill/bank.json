@@ -76,9 +76,15 @@
       "answer": "empty=2 full=0 mutex=1；生产P(empty) P(mutex) 写 V(mutex) V(full)，消费对称；持锁等待empty会阻止消费者。",
       "source": "408/operating-system/detail/case-2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "correct",
+          "note": "生产消费PV顺序及满缓冲持锁等待导致死锁均正确；初值full=0、mutex=1明确，empty首段语音转录不清，按上下文暂不扣分，正确初值2。"
+        }
+      ],
+      "nextReview": "2026-12-17"
     },
     {
       "id": "OS-006",
