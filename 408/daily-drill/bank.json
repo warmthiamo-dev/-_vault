@@ -873,9 +873,14 @@
           "date": "2026-12-08",
           "result": "partial",
           "error": "独立正确回答CALL的PC=2000H、返回地址1008H、ESP向低地址移动，RET取返回地址且PC=1008H，递归不复制代码；误写RET后ESP=EBP+4、EBP指向返回地址，ESP未明确为栈顶；初始调用加三次递归误答3帧（应4帧），未完整回答EBP作用及独立局部变量保存。已讲解传统32位栈帧及CALL/建栈/撤栈/RET时序。"
+        },
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "CALL后PC=2000H、RET后PC=1008H及ESP=3000H、ESP栈顶/EBP栈帧基址、4活动栈帧且不复制代码均正确；CALL后ESP=2FFCH未答，误以为CALL压入上下文/寄存器而非返回地址1008H，未给出压栈地址。"
         }
       ],
-      "nextReview": "2026-12-10"
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-020",
