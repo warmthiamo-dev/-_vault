@@ -710,9 +710,15 @@
       "answer": "22、4、6位。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "partial",
+          "error": "独立正确算出偏移6、组号4、Tag22；第四问保持组数和块大小不变却按总容量不变推导组数减半，需区分相联度、组数、容量。"
+        }
+      ],
+      "nextReview": "2026-12-12"
     },
     {
       "id": "CO-013",
