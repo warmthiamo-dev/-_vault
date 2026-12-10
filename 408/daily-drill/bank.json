@@ -665,7 +665,7 @@
       "answer": "0、4、5、9；最后13拍完成。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-04",
@@ -681,9 +681,14 @@
           "date": "2026-12-07",
           "result": "partial",
           "error": "独立正确判断M0/M0/M1/M1及启动0/4/5，能区分4拍占用；口述不便未独立给出A5启动9及总耗时13，按基本掌握记录。"
+        },
+        {
+          "date": "2026-12-10",
+          "result": "correct",
+          "note": "独立准确给出M0/M0/M1/M1，启动0/4/5/9，完成4/8/9/13，总13拍；正确解释同体等待、异体可重叠和顺序启动。"
         }
       ],
-      "nextReview": "2026-12-09"
+      "nextReview": "2026-12-17"
     },
     {
       "id": "CO-011",
