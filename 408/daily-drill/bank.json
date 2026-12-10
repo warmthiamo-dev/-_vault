@@ -946,9 +946,15 @@
       "answer": "10.664GB/s，不再乘2。",
       "source": "408/computer-organization/ch6.html",
       "priority": "core",
-      "status": "unseen",
-      "history": [],
-      "nextReview": null
+      "status": "incorrect",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "incorrect",
+          "error": "用户回答不知道，未独立掌握MT/s含义、带宽计算及DDR不重复乘2。"
+        }
+      ],
+      "nextReview": "2026-12-11"
     },
     {
       "id": "CO-027",
