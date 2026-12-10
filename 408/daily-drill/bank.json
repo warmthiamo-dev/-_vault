@@ -300,9 +300,15 @@
       "answer": "独立open两个实例、偏移独立；dup共享实例和偏移；同文件同inode。",
       "source": "408/operating-system/detail/case-4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "result": "correct",
+          "note": "四问独立正确，两次open独立表项，dup共享表项及偏移，三者同inode。"
+        }
+      ],
+      "nextReview": "2026-12-17"
     },
     {
       "id": "OS-018",
