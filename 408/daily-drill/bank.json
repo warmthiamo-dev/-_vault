@@ -496,9 +496,15 @@
       "answer": "66→35→140→171；2→1→0→3→4，移动6。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "partial",
+          "error": "正确每柱面40簇、每磁道10簇、35号簇柱面0及用商求柱面、SSTF每步最近原则；未独立计算其余柱面、服务顺序及总移动6，口述不便。"
+        }
+      ],
+      "nextReview": "2026-12-13"
     },
     {
       "id": "OS-026",
@@ -1193,15 +1199,20 @@
       "answer": "10、1、1、1；选择扩展器、ALU结果、rt目的寄存器并允许写入。",
       "source": "408/weakness-review/index.html#q44",
       "priority": "high",
-      "status": "review",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
           "result": "review",
           "note": "用户要求加入复习；尚未独立复测，不记为答错。"
+        },
+        {
+          "date": "2026-12-11",
+          "result": "correct",
+          "note": "独立正确ALUBsrc=10、RegWsrc=1、RegDst=1、RegWr=1；正确解释M型符号扩展不改变低位移位数字段，可共用ExtOp。原题简化转录遗漏ALUAsrc MUX、RegDst端口编号和RegWr连接，用户指出，不能扣分。原题第43/44题已在未批注真题A4第12/13页核对，num=IR[7:4]。"
         }
       ],
-      "nextReview": "2026-12-06"
+      "nextReview": "2026-12-18"
     },
     {
       "id": "CO-033",
