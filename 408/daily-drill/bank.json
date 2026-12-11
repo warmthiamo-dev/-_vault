@@ -683,9 +683,15 @@
       "answer": "19 mod 4=3，19 div 4=4。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "correct",
+          "note": "独立正确计算19 div 4=4、mod 4=3，M3体内地址4（零起第5个单元），正确解释低2位选体、高位选体内地址。"
+        }
+      ],
+      "nextReview": "2026-12-18"
     },
     {
       "id": "CO-010",
