@@ -1060,15 +1060,20 @@
       "answer": "10.664GB/s，不再乘2。",
       "source": "408/computer-organization/ch6.html",
       "priority": "core",
-      "status": "incorrect",
+      "status": "partial",
       "history": [
         {
           "date": "2026-12-10",
           "result": "incorrect",
           "error": "用户回答不知道，未独立掌握MT/s含义、带宽计算及DDR不重复乘2。"
+        },
+        {
+          "date": "2026-12-11",
+          "result": "partial",
+          "error": "理解MT/s为每秒百万次传输、64bit=8B及传输率×每次字节数；未算出10.664GB/s，仍误认为DDR需要再乘2。口述133/交三三疑为1333转录误差，不单独扣分。"
         }
       ],
-      "nextReview": "2026-12-11"
+      "nextReview": "2026-12-13"
     },
     {
       "id": "CO-027",
@@ -1132,7 +1137,7 @@
       "answer": "集中占用、按需挪用周期、分时交替；CPU初始化与完成收尾。",
       "source": "408/computer-organization/ch7.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-06",
@@ -1146,11 +1151,11 @@
         },
         {
           "date": "2026-12-11",
-          "result": "partial",
-          "error": "正确解释停止CPU访存、DMA按需申请总线（周期挪用）、固定时段交替及DMA优先防止缓冲溢出；第三种仍口述为周期挪用，可能口误，需明确固定交替名称。停止CPU访存不等于CPU完全停止执行。"
+          "result": "correct",
+          "note": "用户补充明确T1 CPU、T2 DMA对应交替访存，确认此前名称口误；三种机制和DMA优先原因均正确。停止CPU访存不等于CPU完全停止执行已提醒。"
         }
       ],
-      "nextReview": "2026-12-13"
+      "nextReview": "2026-12-18"
     },
     {
       "id": "CO-031",
