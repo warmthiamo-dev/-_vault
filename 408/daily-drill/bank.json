@@ -562,9 +562,15 @@
       "answer": "最高位权-128，其余0；无符号128。",
       "source": "408/computer-organization/ch2.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "partial",
+          "error": "正确回答有符号-128、无符号128及正数上限127，知道数学取负+128超范围；未明确实际8位取反加1结果仍10000000，需区分数学值与机器位模式。末段语音转录为118，结合超127的表述理解为128。"
+        }
+      ],
+      "nextReview": "2026-12-13"
     },
     {
       "id": "CO-004",
