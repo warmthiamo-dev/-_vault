@@ -931,7 +931,7 @@
       "answer": "R1←R3−M[R2]；按题图先访存、暂存R3、ALU减法、写回；单总线分时供双操作数，具体拍数依图。",
       "source": "408/computer-organization/ch5.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-04",
@@ -947,9 +947,14 @@
           "date": "2026-12-10",
           "result": "partial",
           "error": "目的在前仍误写R1−R3→M[R2]，RTL未作答；Y暂存双操作数机制正确，Z避免结果干扰总线基本正确。核心执行未掌握，次日复测。"
+        },
+        {
+          "date": "2026-12-11",
+          "result": "correct",
+          "note": "独立正确口述R1←R3−M[R2]、R2→MAR、主存读入MDR、R3→Y、ALU减法→Z→R1，理解Y暂存被减数、Z暂存结果及单总线限制。术语需规范：MAR提供地址而非数据，CPU内部总线非系统总线；口述等价RTL，核心掌握。"
         }
       ],
-      "nextReview": "2026-12-11"
+      "nextReview": "2026-12-18"
     },
     {
       "id": "CO-022",
