@@ -64,9 +64,15 @@
       "answer": "依次进行；文件系统空闲管理结构在逻辑格式化建立。",
       "source": "408/operating-system/detail/case-1.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "correct",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "correct",
+          "note": "独立正确给出物理格式化→分区→逻辑格式化→安装OS，物理格式化划分扇区，逻辑格式化建立文件目录及空闲块管理结构。"
+        }
+      ],
+      "nextReview": "2026-12-18"
     },
     {
       "id": "OS-005",
