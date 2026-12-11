@@ -868,9 +868,15 @@
       "answer": "两个源寄存器与目的寄存器；必须按题给ISA字段和功能码。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "review",
-      "history": [],
-      "nextReview": null
+      "status": "partial",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "result": "partial",
+          "error": "R5/R2/R3二进制数值正确但均只写4位，未明确rs1/rs2/rd源、目的分工；认为或口述可以写出完整指令，未说明缺少opcode及功能码无法确定完整编码。"
+        }
+      ],
+      "nextReview": "2026-12-13"
     },
     {
       "id": "CO-018",
