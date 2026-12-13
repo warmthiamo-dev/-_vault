@@ -281,15 +281,20 @@
       "answer": "FIFO不刷新，LRU刷新；空框装入算缺页不算置换。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-08",
           "result": "partial",
           "error": "FIFO与LRU淘汰对象正确；将空闲页框调入误判为置换，类比调度而非抢占。缺页不一定置换。"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "correct",
+          "note": "手写独立正确给出FIFO缺页5/置换2、LRU缺页6/置换3，FIFO命中不刷新、LRU刷新，空闲页框装入不算置换；草稿命中标记正确，未完整逐页框列状态但核心四问全部正确。"
         }
       ],
-      "nextReview": "2026-12-10"
+      "nextReview": "2026-12-20"
     },
     {
       "id": "OS-015",
