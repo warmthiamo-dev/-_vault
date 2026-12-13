@@ -460,15 +460,20 @@
       "answer": "DMA已搬到主存，CPU检查状态更新请求等；中断驱动常由CPU搬数据。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-11",
           "result": "partial",
           "error": "知道DMA主要在预处理和后处理需CPU介入；误认为完成中断后CPU搬运DMA缓冲数据或再指定主存目的地址（目的地址应预处理配置），混淆普通中断驱动与程序查询轮询。需复测三种方式的数据路径及完成中断收尾。"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "correct",
+          "note": "手写独立正确回答DMA初始化读写位置及传输量、DMA搬运磁盘至主存、完成中断时数据已在主存无需CPU再次搬运、查询/中断由CPU搬运而DMA由控制器搬运，查询主动轮询。补充规范术语传输方向、主存起始地址。"
         }
       ],
-      "nextReview": "2026-12-13"
+      "nextReview": "2026-12-20"
     },
     {
       "id": "OS-024",
