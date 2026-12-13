@@ -936,9 +936,14 @@
           "date": "2026-12-10",
           "result": "partial",
           "error": "CALL后PC=2000H、RET后PC=1008H及ESP=3000H、ESP栈顶/EBP栈帧基址、4活动栈帧且不复制代码均正确；CALL后ESP=2FFCH未答，误以为CALL压入上下文/寄存器而非返回地址1008H，未给出压栈地址。"
+        },
+        {
+          "date": "2026-12-13",
+          "result": "partial",
+          "error": "手写正确CALL后PC2000H、仅压返回地址（主动划掉旧EBP）、RET后PC1008H/ESP3000H、4活动栈帧且不复制代码；CALL后ESP及返回地址所在位置均写2FF8H而非2FFCH，可能混淆8B指令长度与4B压栈宽度或多计旧EBP；ESP作用表述仍需明确栈顶。"
         }
       ],
-      "nextReview": "2026-12-12"
+      "nextReview": "2026-12-15"
     },
     {
       "id": "CO-020",
