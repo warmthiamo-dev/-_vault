@@ -263,15 +263,20 @@
       "answer": "0x3231；访问位用于近似近期使用，修改位用于写回判断。",
       "source": "408/operating-system/detail/case-3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-10",
           "result": "partial",
           "error": "页内偏移10位及二进制拼接意识正确，未独立给出最终0x3231；普通CLOCK访问位及改进型四类优先关系正确，需补充修改位决定写回、访问位会被扫描清零。"
+        },
+        {
+          "date": "2026-12-14",
+          "result": "correct",
+          "note": "手写独立正确页内偏移10位、物理地址3231H（主动纠正直接十六进制拼接）、普通CLOCK A=1清零继续扫描、M=1淘汰需写回、改进型典型优先顺序丁乙甲丙。"
         }
       ],
-      "nextReview": "2026-12-12"
+      "nextReview": "2026-12-21"
     },
     {
       "id": "OS-014",
