@@ -896,7 +896,7 @@
       "answer": "1+0.05×20=2ns。",
       "source": "408/computer-organization/ch3.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-08",
@@ -907,9 +907,14 @@
           "date": "2026-12-10",
           "result": "partial",
           "error": "命中1ns、缺失总21ns正确；两种题意的加权公式结构正确，但两次语音转录均为0.5而非0.05，未给最终2ns和1.95ns；可能口误或转录误差，待确认。"
+        },
+        {
+          "date": "2026-12-14",
+          "result": "correct",
+          "note": "手写独立正确命中1ns、缺失21ns、额外缺失代价情形2ns、缺失总时间20ns情形1.95ns、命中率98%情形1.4ns；百分数0.05/0.02及单位均正确，纠正此前错误。"
         }
       ],
-      "nextReview": "2026-12-12"
+      "nextReview": "2026-12-21"
     },
     {
       "id": "CO-017",
