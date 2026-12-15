@@ -832,7 +832,7 @@
       "answer": "两页；页框与Cache块是不同粒度，按各自大小拆位。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-10",
@@ -843,9 +843,14 @@
           "date": "2026-12-13",
           "result": "partial",
           "error": "手写正确跨2页（1/2号）、偏移FFC/003、每页框2^6=64个主存块；再次将含首尾地址区间长度算成7B，遗漏+1；交换层次仅写页框=外存、Cache=主存，未完整给出主存↔外存按页、Cache↔主存按块。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "correct",
+          "note": "独立正确计算含首尾的12B（主动加1）、虚页2/3、偏移FFA/005、每页框64块、主存外存按页及Cache主存按块交换；口述页框术语规范为页。此前反复遗漏的+1及交换层次均纠正。"
         }
       ],
-      "nextReview": "2026-12-15"
+      "nextReview": "2026-12-22"
     },
     {
       "id": "CO-014",
