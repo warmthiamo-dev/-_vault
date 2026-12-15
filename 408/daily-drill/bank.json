@@ -503,15 +503,20 @@
       "answer": "280号扇区，柱面3磁头2扇区0；20不能直接位截取。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-10",
           "result": "partial",
           "error": "按簇直接除法正确，柱面3磁头2扇区0正确；未单独写逻辑扇区280，盘面与磁头术语需规范。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "correct",
+          "note": "独立正确每磁道10簇、每柱面40簇、逻辑扇区314、柱面3磁头3扇区14；正确理解20非2的整数次幂，不能直接截取位段。规范磁头号术语。"
         }
       ],
-      "nextReview": "2026-12-12"
+      "nextReview": "2026-12-22"
     },
     {
       "id": "OS-025",
@@ -1151,7 +1156,7 @@
       "answer": "10.664GB/s，不再乘2。",
       "source": "408/computer-organization/ch6.html",
       "priority": "core",
-      "status": "partial",
+      "status": "mastered",
       "history": [
         {
           "date": "2026-12-10",
@@ -1172,9 +1177,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "note": "口述正确1600 MT/s传输率、单通道1600×8B、MB/s转GB/s乘10^-3、MT/s不重复乘2而DDR数据总线MHz需乘2；已纠正此前单位换算错误。未回答双通道，未给出12.8/25.6/25.6 GB/s数值，判部分掌握。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "pass",
+          "note": "用户明确不想再写带宽题，要求停止复测；计算机制和单位换算已掌握，前次未给最终数值及双通道答案，保留原部分作答历史，按用户要求免复测。"
         }
       ],
-      "nextReview": "2026-12-17"
+      "nextReview": null
     },
     {
       "id": "CO-027",
