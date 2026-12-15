@@ -850,7 +850,7 @@
       "answer": "可以，查页表获得物理地址后Cache命中。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-04",
@@ -871,9 +871,14 @@
           "date": "2026-12-13",
           "result": "partial",
           "error": "手写前三问正确：三者可并存、不缺页（页表有效）、页框号拼页内偏移；第四问已主动画页表回填TLB，纠正三次遗漏，但将页表缺页→外存调入主存→更新页表画为本题必经路径，与题设页面驻留矛盾。须区分通用分支与本题实际路径。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "correct",
+          "note": "独立正确回答TLB未命中、页驻留、Cache命中可并存，不缺页且不访外存；查页表取得物理页框号并拼接偏移、回填TLB（语音table按上下文理解）、Cache命中直接取数据。未混入缺页分支，纠正此前四次复测遗漏。术语规范为虚页号、物理页框号。"
         }
       ],
-      "nextReview": "2026-12-15"
+      "nextReview": "2026-12-22"
     },
     {
       "id": "CO-015",
