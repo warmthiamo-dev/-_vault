@@ -1088,15 +1088,20 @@
       "answer": "R、M[R]、M[基址或形式地址+变址]，按题设。",
       "source": "408/computer-organization/ch4.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-09",
           "result": "partial",
           "note": "寄存器直接、间接及访存判断正确；变址算出EA=1200但漏取M[1200]=90。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "correct",
+          "note": "手写四行EA、操作数、访存次数全对：直接R1无EA/1000/0；间接R1 1000/60/1；变址1200/90/1；间接R3 1200/90/1。已纠正遗漏取操作数的历史错误。附加文字问未单独写，但表格已体现EA与操作数区别，判通过。"
         }
       ],
-      "nextReview": "2026-12-11"
+      "nextReview": "2026-12-23"
     },
     {
       "id": "CO-021",
