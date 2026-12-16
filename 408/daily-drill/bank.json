@@ -649,6 +649,11 @@
           "date": "2026-12-16",
           "result": "partial",
           "error": "手写.i/.s/.o正确，遗漏第四个可执行文件；按题序第二问答汇编（应编译），第三问答链接（应汇编）；链接答重定位，遗漏符号解析；CPU直接执行机器语言、同ISA可有不同微体系结构正确。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "assisted_partial",
+          "note": "下一题照片红笔已补写.exe并将第二问改为编译、第三问改为汇编；符号解析未见补写，保留原独立作答部分掌握记录。"
         }
       ],
       "nextReview": "2026-12-18"
@@ -989,15 +994,20 @@
       "answer": "两个源寄存器与目的寄存器；必须按题给ISA字段和功能码。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-11",
           "result": "partial",
           "error": "R5/R2/R3二进制数值正确但均只写4位，未明确rs1/rs2/rd源、目的分工；认为或口述可以写出完整指令，未说明缺少opcode及功能码无法确定完整编码。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "correct",
+          "note": "手写独立正确rd目的R13、rs1源R6、rs2源R9，32个寄存器需5位，编码00110/01001/01101全部正确；明确仅知寄存器编号而缺opcode不能确定整条机器码，补充funct3/funct7同样需题给。纠正此前4位编码及完整编码误判。"
         }
       ],
-      "nextReview": "2026-12-13"
+      "nextReview": "2026-12-23"
     },
     {
       "id": "CO-018",
