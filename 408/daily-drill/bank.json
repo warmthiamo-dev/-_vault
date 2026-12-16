@@ -1213,7 +1213,7 @@
       "answer": "IF与MEM争同一端口；分离I/D Cache可缓解。",
       "source": "408/computer-organization/ch5.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-09",
@@ -1224,9 +1224,14 @@
           "date": "2026-12-14",
           "result": "partial",
           "error": "手写正确I1 MEM与I4 IF冲突、LOAD在MEM产生数据而ADD在EX使用、需等待LOAD取数据、WB写回寄存器（纠正上次错误）；第二问将指令/数据Cache写成指令/数据寄存器，未明确独立访问端口；第三问仅写数据，未指明RAW/Load-Use；第五问未明确MEM末尾产生而同拍EX开始需要，故转发仍需停一拍。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "correct",
+          "note": "手写独立正确I1 MEM与I4 IF结构冲突、指令数据分离、RAW涉及R5、I1访存取数后才能给I2、停顿后I2第5拍EX、I1 WB写回R5。结合第五问认可第四问机制；补充规范为分离I/D Cache独立访问通路、MEM第4拍末产生数据。历史主要错误已纠正，判通过。"
         }
       ],
-      "nextReview": "2026-12-16"
+      "nextReview": "2026-12-23"
     },
     {
       "id": "CO-026",
