@@ -526,15 +526,20 @@
       "answer": "66→35→140→171；2→1→0→3→4，移动6。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-11",
           "result": "partial",
           "error": "正确每柱面40簇、每磁道10簇、35号簇柱面0及用商求柱面、SSTF每步最近原则；未独立计算其余柱面、服务顺序及总移动6，口述不便。"
+        },
+        {
+          "date": "2026-12-15",
+          "result": "correct",
+          "note": "12月16日早晨续答12月15日场次；独立正确每柱面40簇、A/B/C/D柱面0/2/5/4，SSTF服务BADC（2号柱面时A/D同距按先到选A），磁头目标2/0/4/5，总移动8。"
         }
       ],
-      "nextReview": "2026-12-13"
+      "nextReview": "2026-12-23"
     },
     {
       "id": "OS-026",
