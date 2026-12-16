@@ -834,15 +834,20 @@
       "answer": "22、4、6位。",
       "source": "408/computer-organization/ch3.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-10",
           "result": "partial",
           "error": "独立正确算出偏移6、组号4、Tag22；第四问保持组数和块大小不变却按总容量不变推导组数减半，需区分相联度、组数、容量。"
+        },
+        {
+          "date": "2026-12-16",
+          "result": "correct",
+          "note": "手写自行划掉初始错误，最终独立正确Tag22/组号4/偏移6，64行、4KiB；保持16组改8路字段不变且128行8KiB；保持4KiB改8路为64行8组，字段23/3/6。已区分组数和容量不变。"
         }
       ],
-      "nextReview": "2026-12-12"
+      "nextReview": "2026-12-23"
     },
     {
       "id": "CO-013",
