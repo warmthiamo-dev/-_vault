@@ -11,7 +11,7 @@
       "answer": "命令面向用户，程序接口供应用请求系统服务；read请求内核服务，strlen通常用户态完成。",
       "source": "408/operating-system/detail/case-1.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-11",
@@ -27,9 +27,14 @@
           "date": "2026-12-16",
           "result": "assisted_partial",
           "note": "用户说明已删除第四问的‘硬件’表述，改为文件系统等；认可修正，仍需区分请求内核服务与访问内核空间地址，不重复扣硬件表述，保留部分掌握状态。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "手写否、不需要，read访问文件系统故进入内核；已区分请求内核服务与直接访问内核地址空间，strlen无需进入内核，历史错因纠正。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "OS-002",
@@ -564,7 +569,7 @@
       "answer": "磁盘输出井→内存输出缓冲→打印机；不等于。",
       "source": "408/operating-system/detail/case-5.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-09",
@@ -580,9 +585,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "error": "正确输出井在磁盘、输出缓冲区在主存、提交不等于打印完成、逻辑共享而物理独占；将输出进程职责误作提交任务，实际负责从输出井取待输出数据经输出缓冲送设备；未明确多个用户进程提交任务至输出井排队机制。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "手绘用户进程→输出井→由输出进程送输出缓冲区→打印机；输出进程取数据，提交不等于完成。核心错因纠正，多个任务按输出井队列等待为补充。"
         }
       ],
-      "nextReview": "2026-12-17"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "OS-027",
@@ -610,7 +620,7 @@
       "answer": "IC×CPI/f；仅其他因素不变才成立。",
       "source": "408/computer-organization/ch1.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-08",
@@ -626,9 +636,14 @@
           "date": "2026-12-16",
           "result": "assisted_partial",
           "note": "下一题照片右上角已正确订正CPI定义为一条指令执行所需时钟周期，并写出12亿=1.2×10^9；原加速比未见订正，保留部分掌握。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "原时间1.2s，优化后0.5s，加速比1.2/0.5=2.4正确；加速比宜写2.4倍，性能提升140%。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-002",
@@ -654,6 +669,11 @@
           "date": "2026-12-16",
           "result": "assisted_partial",
           "note": "下一题照片红笔已补写.exe并将第二问改为编译、第三问改为汇编；符号解析未见补写，保留原独立作答部分掌握记录。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "partial",
+          "error": "第1问未见作答；第2问将重定位写成程序地址适应物理地址，混淆链接重定位和装入/地址映射，未写符号解析；待复测符号定义引用匹配和按最终布局修补地址引用。"
         }
       ],
       "nextReview": "2026-12-18"
@@ -1017,7 +1037,7 @@
       "answer": "1004H-8=0FFCH。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-10",
@@ -1033,9 +1053,14 @@
           "date": "2026-12-16",
           "result": "partial",
           "error": "手写取指后PC2004H、OFFSET补码FFFDH、实际字节位移-12B、未跳转PC2004H均正确；跳转目标写1FF4H，等于取指前PC减12，正确为2004H-0CH=1FF8H。按16位字编址取指PC2002H正确，但转移仍写1FF4H，未将-12B换算为-6个编址单位，正确2002H-6=1FFCH。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "字节编址PC2004H、位移-12B、目标1FF8H；16位字编址PC2002H、位移-6字、目标1FFCH，全正确。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-019",
@@ -1045,7 +1070,7 @@
       "answer": "call保存返回地址并转移，ret恢复返回地址；递归只新增活动栈帧。",
       "source": "408/computer-organization/ch4.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-05",
@@ -1076,9 +1101,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "error": "数值变式CALL地址2000H、长度6B、入口4000H、ESP5000H：PC4000H、返回地址2006H、RET后PC2006H/ESP5000H正确；CALL后ESP误写4FF8H，认为返回地址占4FFCH和4FF8H两个4B槽，继而PUSH EBP及MOV EBP,ESP均错为4FF4H；第六问未答。需明确32位返回地址仅4B、地址4FFC至4FFF，区分指令长度与压栈数据长度。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "CALL后PC4000H、ESP4FFCH、返回2006H、长度4B，手绘栈图及PUSH后ESP4FF8H、MOV后EBP4FF8H正确，明确压入地址而非指令；补充地址范围4FFC至4FFF。"
         }
       ],
-      "nextReview": "2026-12-17"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-020",
@@ -1144,7 +1174,7 @@
       "answer": "PC→MAR，读主存→MDR，MDR→IR；PC按指令长度更新。",
       "source": "408/computer-organization/ch5.html",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-08",
@@ -1155,9 +1185,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "error": "12月16日续答12月15日场次；正确区分MAR地址与MDR数据、取指后PC2004H/MAR2000H/MDR及IR12345678H，知道字节编址32位指令PC+4；口述取指链遗漏MDR→IR，PC传的是地址而非指令；未完整明确IR功能。第五问按32位字编址误答8字节（可能听错题意），应PC+1，指令仍4B。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "PC→MAR、按MAR访问主存→MDR→IR，IR为12345678H，字节编址PC2004H，32位字编址涂改处辨认为2001H，旁注明一地址单元4B；按核心通过。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-023",
@@ -1185,7 +1220,7 @@
       "answer": "前者组合时序逻辑，后者读取控制存储器中的微指令。",
       "source": "408/computer-organization/ch5.html",
       "priority": "core",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-08",
@@ -1201,9 +1236,14 @@
           "date": "2026-12-16",
           "result": "partial",
           "error": "手写速度、修改难度、机器指令→微程序→微指令→微命令层次及微指令普通程序员不可见正确；RISC/CISC典型对应再次写反（硬布线CISC、微程序RISC）；图①CU未说明组合/时序逻辑，②μPC③CM在简化图中可作为微地址寄存器到控制存储器路径，但未写CM读出微指令至μIR并生成微命令的机制；微指令写CPU内ROM，需明确CM是专用控制存储器而非主存，ROM是常见实现。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "RISC硬布线/CISC微程序典型对应正确，图示微地址寄存器、CM、微指令寄存器到微命令路径正确，CM不属于主存。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-025",
@@ -1530,9 +1570,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "error": "口述正确8数据块+1一级间接索引块（先说直接后自行纠正）、inode1000/201、两类位图1改0、父目录删除dir1目录项并调整引用/链接计数（较前进步）；第二问误将回收磁盘块表述为存放inode的块，实际应回收file的8数据块+1间接索引块及dir1自身占用的目录数据块/索引块，不是整块inode表；父目录遗漏修改时间等元数据。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "partial",
+          "error": "8个数据块、5直接及1一级间接索引基本正确；正确回收dir1自身数据块及inode，不回收整块inode表，知道两个inode位图置0；遗漏数据/索引块位图、父目录修改时间及链接计数，将open count写为删除时需改的元数据。"
         }
       ],
-      "nextReview": "2026-12-17"
+      "nextReview": "2026-12-18"
     },
     {
       "id": "CO-034",
@@ -1542,7 +1587,7 @@
       "answer": "PC属于ISA状态，转移指令可控制；IR/MAR/MDR是内部实现。PSW部分位受特权限制，PC也不一定能直接读写。",
       "source": "408/weakness-review/index.html#co-1207-reg",
       "priority": "high",
-      "status": "partial",
+      "status": "correct",
       "history": [
         {
           "date": "2026-12-07",
@@ -1558,9 +1603,14 @@
           "date": "2026-12-15",
           "result": "partial",
           "error": "12月16日续答12月15日场次。六个寄存器可见性全部正确，明确可见不等于任意修改、普通指令可改变PC，ISA和微体系结构基本区分；PC可见原因以函数调用/栈观察为例但未明确ISA状态，IR/MAR/MDR不可见原因不够明确；误认为用户态算术指令不能改变ZF/CF/OF，需区分运算标志与特权控制位；MAR/MDR归属口述体系结构，需明确为微体系结构。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "correct",
+          "note": "用户态ADD可改变ZF/CF/OF，不可任意修改PSW特权控制位；PC为ISA可见，IR/MAR/MDR为内部硬件设计状态，核心错因纠正；补充ISA规定程序员可见状态而非仅指令格式。"
         }
       ],
-      "nextReview": "2026-12-18"
+      "nextReview": "2026-12-24"
     },
     {
       "id": "CO-035",
@@ -1792,9 +1842,14 @@
           "date": "2026-12-16",
           "result": "partial",
           "error": "手写正确区分BIOS与ROM、PC指向固件入口、内核需装入主存；第5问明确回答“不是”，正确知道不需要等内核运行才能执行特权指令，之前该错因已纠正。第3问遗漏磁盘保存引导程序及内核，保留此唯一待巩固点。原批改误读第5问，现已更正。"
+        },
+        {
+          "date": "2026-12-17",
+          "result": "partial",
+          "error": "第1问仅写自举/引导程序，仍漏写操作系统内核存于磁盘；第2、3问BIOS加载引导程序、引导程序加载内核正确，不重复扣特权指令。"
         }
       ],
-      "nextReview": "2026-12-17"
+      "nextReview": "2026-12-18"
     },
     {
       "id": "OS-034",
